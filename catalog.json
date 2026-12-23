@@ -1,43 +1,48 @@
 {
   "apps": {
     "ledge": {
+      "id": "ledge",
       "name": "Ledge",
+      "group": "windows-applications",
       "summary": "A bar for your screen edge: clipboard history, launcher, screenshots, notes, passwords and more",
       "platform": "Windows 10, 11",
       "order": 1,
-      "id": "ledge",
       "channels": {}
     },
     "intent": {
+      "id": "intent",
       "name": "Intent",
+      "group": "windows-applications",
       "summary": "Choose which apps, Chrome profiles and websites use your VPN, Wi-Fi or Ethernet",
       "platform": "Windows 10, 11",
       "order": 2,
-      "id": "intent",
       "channels": {}
     },
     "job-radar": {
-      "name": "Job Radar",
-      "summary": "Searches job boards and company career pages, ranks the matches and emails you a daily report",
-      "platform": "Windows",
-      "order": 3,
       "id": "job-radar",
+      "name": "Job Radar",
+      "group": "web-applications",
+      "summary": "Searches job boards and company career pages, ranks the matches and emails you a daily report",
+      "platform": "Windows PC, any browser",
+      "order": 3,
       "channels": {}
     },
     "vectorforge": {
-      "name": "Vectorforge",
-      "summary": "Turns PNG, JPG and other images into clean SVG, PDF, EPS or DXF files on your own PC",
-      "platform": "Windows",
-      "order": 4,
       "id": "vectorforge",
+      "name": "Vectorforge",
+      "group": "web-applications",
+      "summary": "Turns PNG, JPG and other images into clean SVG, PDF, EPS or DXF files on your own PC",
+      "platform": "Windows PC, any browser",
+      "order": 4,
       "channels": {}
     },
     "vidpull": {
+      "id": "vidpull",
       "name": "VidPull",
-      "summary": "Browser extension that finds the videos and audio on a page and saves them",
+      "group": "browser-extensions",
+      "summary": "Finds the videos and audio on a page and saves them",
       "platform": "Chrome, Edge, Brave",
       "order": 5,
-      "id": "vidpull",
       "channels": {}
     }
   }

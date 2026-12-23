@@ -1,3 +1,5 @@
+[RV Suite](https://github.com/RV-Suite/downloads) › [Windows applications](https://github.com/RV-Suite/downloads/tree/main/windows-applications) › Intent
+
 # Intent
 
 Choose how each app connects on Windows. Send some programs, Chrome profiles, tab groups or websites through your VPN, others through Wi-Fi or Ethernet, and block the rest.

@@ -1,3 +1,5 @@
+[RV Suite](https://github.com/RV-Suite/downloads) › [Web applications](https://github.com/RV-Suite/downloads/tree/main/web-applications) › Job Radar
+
 # Job Radar
 
 Describe the job you want, and Job Radar searches job boards and company career pages for you. It removes duplicates and closed jobs, ranks the rest and can email you a daily report with direct apply links.

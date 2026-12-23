@@ -1,0 +1,26 @@
+[RV Suite](../README.md) › Browser extensions
+
+# Browser extensions
+
+Small add-ons for Chrome, Edge or Brave. They add a button to your browser and work on the pages you visit.
+
+<!-- downloads:start -->
+| App | What it does | Works on | Latest |
+|---|---|---|---|
+| [**VidPull**](vidpull) | Finds the videos and audio on a page and saves them | Chrome, Edge, Brave | Coming soon |
+<!-- downloads:end -->
+
+## How to install
+
+1. Download the zip and extract it to a folder you will keep.
+2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the folder.
+
+## Extensions that belong to another app
+
+These only work together with their Windows application, so you download them from that app's page.
+
+| Extension | Works with | What it adds |
+|---|---|---|
+| Ledge Companion | [Ledge](../windows-applications/ledge) | Browser downloads and password suggestions in Ledge |
+| Intent for Chrome | [Intent](../windows-applications/intent) | Routes for Chrome profiles, tab groups and sites |

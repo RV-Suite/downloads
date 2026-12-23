@@ -1,3 +1,5 @@
+[RV Suite](https://github.com/RV-Suite/downloads) › [Browser extensions](https://github.com/RV-Suite/downloads/tree/main/browser-extensions) › VidPull
+
 # VidPull
 
 A browser extension that finds the videos and audio on the page you're watching and saves them in the quality and format you choose.
