@@ -1,0 +1,31 @@
+# Install Intent
+
+You need Windows 10 or 11 (64-bit) and an administrator account, because Intent changes network routes and loads a network driver.
+
+## Install
+
+1. Download **Intent for Windows** from the [Intent page](README.md#download) and unzip it.
+2. Double-click `Install Intent.cmd` and allow the administrator prompt. Windows may warn about an unknown publisher, because the app isn't code-signed.
+3. Intent starts, with shortcuts in the Start menu and on the Desktop.
+
+## Set it up
+
+1. Connect your VPN as usual. Intent detects it. With no VPN, skip this step.
+2. On **Overview**, choose what everything else uses.
+3. In **Apps**, pick a program and choose VPN, Wi-Fi, Ethernet, Normal or Block.
+
+## Add Chrome
+
+Repeat for each Chrome profile you want to route.
+
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. Click **Load unpacked** and choose `C:\Program Files\Intent\chrome-extension`.
+3. Click the Intent icon and enter the pairing code from Intent's **Browser** page.
+
+## Update
+
+Install the new version over the old one. Your rules and settings are kept. Then reload the extension in `chrome://extensions`.
+
+## Uninstall
+
+Open **Settings › Apps › Installed apps › Intent › Uninstall**.
