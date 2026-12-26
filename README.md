@@ -24,7 +24,7 @@ Tools you use inside your web browser. You install them once on your PC, and the
 
 | App | What it does | Works on | Download latest |
 |---|---|---|---|
-| [**Job Radar**](web-applications/job-radar) | Searches job boards and company career pages, ranks the matches and emails you a daily report | Windows PC, any browser | Coming soon |
+| [**Job Radar**](web-applications/job-radar) | Searches job boards and company career pages, ranks the matches and emails you a daily report | Windows PC, any browser | [**⬇ 1.9.0**](https://github.com/RV-Suite/downloads/raw/main/web-applications/job-radar/Job-Radar-1.9.0.zip) (719 KB) |
 | [**Vectorforge**](web-applications/vectorforge) | Turns PNG, JPG and other images into clean SVG, PDF, EPS or DXF files on your own PC | Windows PC, any browser | Coming soon |
 
 ## [Browser extensions](browser-extensions)

@@ -11,7 +11,20 @@ Describe the job you want, and Job Radar searches job boards and company career 
 ## Download
 
 <!-- downloads:start -->
-The first public download is coming soon.
+### [⬇ Download Job Radar 1.9.0](https://github.com/RV-Suite/downloads/raw/main/web-applications/job-radar/Job-Radar-1.9.0.zip)
+
+Latest version · 26 Dec 2026 · 719 KB · zip file
+
+1. Download the zip and extract it: right-click it, then **Extract All**.
+2. Open **HOW TO INSTALL.txt** and follow the steps.
+
+<details><summary>Check your download (optional)</summary>
+
+SHA-256:
+
+- `Job-Radar-1.9.0.zip`: `d2fc63741cb63d3c5e9145d3a96ef7beda1263c6bd38cddb329af46b004d7da7`
+
+</details>
 <!-- downloads:end -->
 
 [How to install](INSTALL.md) · [What changed](CHANGELOG.md)

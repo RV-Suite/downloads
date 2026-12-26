@@ -41,7 +41,15 @@
       "summary": "Searches job boards and company career pages, ranks the matches and emails you a daily report",
       "platform": "Windows PC, any browser",
       "order": 3,
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "1.9.0",
+          "file": "Job-Radar-1.9.0.zip",
+          "size": 736175,
+          "sha256": "d2fc63741cb63d3c5e9145d3a96ef7beda1263c6bd38cddb329af46b004d7da7",
+          "date": "26 Dec 2026"
+        }
+      }
     },
     "vectorforge": {
       "id": "vectorforge",
