@@ -24,7 +24,15 @@
       "summary": "Choose which apps, Chrome profiles and websites use your VPN, Wi-Fi or Ethernet",
       "platform": "Windows 10, 11",
       "order": 2,
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "0.4.0",
+          "file": "Intent-0.4.0.zip",
+          "size": 58607195,
+          "sha256": "2ca68c9be07243ec273504626fa6dfc08d7f28015eafa2d467b5da6f611d1ba5",
+          "date": "26 Dec 2026"
+        }
+      }
     },
     "job-radar": {
       "id": "job-radar",

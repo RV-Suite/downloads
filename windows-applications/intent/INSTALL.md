@@ -4,9 +4,10 @@ You need Windows 10 or 11 (64-bit) and an administrator account, because Intent 
 
 ## Install
 
-1. Download **Intent for Windows** from the [Intent page](README.md#download) and unzip it.
-2. Double-click `Install Intent.cmd` and allow the administrator prompt. Windows may warn about an unknown publisher, because the app isn't code-signed.
-3. Intent starts, with shortcuts in the Start menu and on the Desktop.
+1. Download the zip from the [Intent page](README.md#download).
+2. Right-click the zip, choose **Extract All** and open the new folder. The same steps are in `HOW TO INSTALL.txt`.
+3. Double-click `Intent-Setup.exe` and allow the administrator prompt. Windows may warn about an unknown publisher, because the app isn't code-signed.
+4. Start Intent from the Start menu or the Desktop.
 
 ## Set it up
 
