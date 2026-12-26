@@ -1,5 +1,13 @@
 # What changed in Ledge
 
+## 3.0.0 preview 12 - 2026-12-22 (in development, not tested on Windows)
+
+Not a finished release. Includes previews 10 and 11.
+- Side window: tab groups with pill tabs and Ctrl+Tab, up to 3 sections that you can resize and fold, and a layout for each profile.
+- Extensions can add their own buttons to the bar.
+- Image tools 1.2.0, Screen recording 1.3.0, Browser companion 1.4.0 with "Never for this site", Secure Notes 1.2.0 (forgot password) and Password Wallet 1.2.1.
+- Extensions you install separately: Counter 1.1.0, Video editor 1.3.0 and Tasks 1.1.1.
+
 ## 3.0.0 preview 9 - 2026-12-14 (in development, not tested on Windows)
 
 Not a finished release. Includes previews 1–8 and 3.0.0_UI1.

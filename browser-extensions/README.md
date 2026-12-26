@@ -5,7 +5,7 @@
 Small add-ons for Chrome, Edge or Brave. They add a button to your browser and work on the pages you visit.
 
 <!-- downloads:start -->
-| App | What it does | Works on | Latest |
+| App | What it does | Works on | Download latest |
 |---|---|---|---|
 | [**VidPull**](vidpull) | Finds the videos and audio on a page and saves them | Chrome, Edge, Brave | Coming soon |
 <!-- downloads:end -->

@@ -5,7 +5,7 @@
 Tools you use inside your web browser. You install them once on your PC, and they open as a page in Chrome, Edge or another browser.
 
 <!-- downloads:start -->
-| App | What it does | Works on | Latest |
+| App | What it does | Works on | Download latest |
 |---|---|---|---|
 | [**Job Radar**](job-radar) | Searches job boards and company career pages, ranks the matches and emails you a daily report | Windows PC, any browser | Coming soon |
 | [**Vectorforge**](vectorforge) | Turns PNG, JPG and other images into clean SVG, PDF, EPS or DXF files on your own PC | Windows PC, any browser | Coming soon |

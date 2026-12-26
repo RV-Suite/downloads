@@ -7,7 +7,15 @@
       "summary": "A bar for your screen edge: clipboard history, launcher, screenshots, notes, passwords and more",
       "platform": "Windows 10, 11",
       "order": 1,
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "2.9.0_UI1",
+          "file": "Ledge-2.9.0_UI1.zip",
+          "size": 51761377,
+          "sha256": "93d46458f87a8a4f93b042bc3cc92ce05d8351a9abfc653854440752847c13ca",
+          "date": "26 Dec 2026"
+        }
+      }
     },
     "intent": {
       "id": "intent",

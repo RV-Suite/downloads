@@ -9,10 +9,23 @@ A bar that sits on any edge of your Windows screen, or floats, and keeps everyda
 ## Download
 
 <!-- downloads:start -->
-The first public download is coming soon.
+### [⬇ Download Ledge 2.9.0_UI1](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-2.9.0_UI1.zip)
+
+Latest version · 26 Dec 2026 · 49.4 MB · zip file
+
+1. Download the zip and extract it: right-click it, then **Extract All**.
+2. Open **HOW TO INSTALL.txt** and follow the steps.
+
+<details><summary>Check your download (optional)</summary>
+
+SHA-256:
+
+- `Ledge-2.9.0_UI1.zip`: `93d46458f87a8a4f93b042bc3cc92ce05d8351a9abfc653854440752847c13ca`
+
+</details>
 <!-- downloads:end -->
 
-New here? Take the **installer with all extensions**. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
+The zip has one installer with every extension included. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
 
 ## What you get
 
@@ -25,7 +38,7 @@ New here? Take the **installer with all extensions**. [How to install](INSTALL.m
 | Password Wallet and Secure Notes | Encrypted passwords and notes, with a recovery key |
 | Reminders, alarms, focus timer, Keep Awake | Full-screen alerts, repeat rules, timed sessions |
 | Units and currency | 150+ currencies and all common units |
-| Downloads | Pause, resume and open browser downloads (needs Ledge Companion) |
+| Downloads | Pause, resume and open browser downloads (needs Ledge Companion, included) |
 | Backup and sync | One encrypted file for everything, with optional Google Drive |
 
 ## Good to know

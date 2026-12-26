@@ -13,16 +13,16 @@ Apps and browser extensions by Ramathota Vinay, in three groups.
 
 Programs you install on your PC. They open in their own window, like any other Windows program.
 
-| App | What it does | Works on | Latest |
+| App | What it does | Works on | Download latest |
 |---|---|---|---|
-| [**Ledge**](windows-applications/ledge) | A bar for your screen edge: clipboard history, launcher, screenshots, notes, passwords and more | Windows 10, 11 | Coming soon |
+| [**Ledge**](windows-applications/ledge) | A bar for your screen edge: clipboard history, launcher, screenshots, notes, passwords and more | Windows 10, 11 | [**⬇ 2.9.0_UI1**](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-2.9.0_UI1.zip) (49.4 MB) |
 | [**Intent**](windows-applications/intent) | Choose which apps, Chrome profiles and websites use your VPN, Wi-Fi or Ethernet | Windows 10, 11 | Coming soon |
 
 ## [Web applications](web-applications)
 
 Tools you use inside your web browser. You install them once on your PC, and they open as a page in Chrome, Edge or another browser.
 
-| App | What it does | Works on | Latest |
+| App | What it does | Works on | Download latest |
 |---|---|---|---|
 | [**Job Radar**](web-applications/job-radar) | Searches job boards and company career pages, ranks the matches and emails you a daily report | Windows PC, any browser | Coming soon |
 | [**Vectorforge**](web-applications/vectorforge) | Turns PNG, JPG and other images into clean SVG, PDF, EPS or DXF files on your own PC | Windows PC, any browser | Coming soon |
@@ -31,7 +31,7 @@ Tools you use inside your web browser. You install them once on your PC, and the
 
 Small add-ons for Chrome, Edge or Brave. They add a button to your browser and work on the pages you visit.
 
-| App | What it does | Works on | Latest |
+| App | What it does | Works on | Download latest |
 |---|---|---|---|
 | [**VidPull**](browser-extensions/vidpull) | Finds the videos and audio on a page and saves them | Chrome, Edge, Brave | Coming soon |
 <!-- downloads:end -->
