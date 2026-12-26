@@ -9,7 +9,20 @@ A browser extension that finds the videos and audio on the page you're watching 
 ## Download
 
 <!-- downloads:start -->
-The first public download is coming soon.
+### [⬇ Download VidPull 3.1.2](https://github.com/RV-Suite/downloads/raw/main/browser-extensions/vidpull/VidPull-3.1.2.zip)
+
+Latest version · 26 Dec 2026 · 181 KB · zip file
+
+1. Download the zip and extract it: right-click it, then **Extract All**.
+2. Open **HOW TO INSTALL.txt** and follow the steps.
+
+<details><summary>Check your download (optional)</summary>
+
+SHA-256:
+
+- `VidPull-3.1.2.zip`: `eadfb5d0fd7945243be3bb1dc55ad988df4d4673f76cf9cd4d51000796454b32`
+
+</details>
 <!-- downloads:end -->
 
 [How to install](INSTALL.md) · [What changed](CHANGELOG.md)

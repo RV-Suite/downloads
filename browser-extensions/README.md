@@ -7,7 +7,7 @@ Small add-ons for Chrome, Edge or Brave. They add a button to your browser and w
 <!-- downloads:start -->
 | App | What it does | Works on | Download latest |
 |---|---|---|---|
-| [**VidPull**](vidpull) | Finds the videos and audio on a page and saves them | Chrome, Edge, Brave | Coming soon |
+| [**VidPull**](vidpull) | Finds the videos and audio on a page and saves them | Chrome, Edge, Brave | [**⬇ 3.1.2**](https://github.com/RV-Suite/downloads/raw/main/browser-extensions/vidpull/VidPull-3.1.2.zip) (181 KB) |
 <!-- downloads:end -->
 
 ## How to install
