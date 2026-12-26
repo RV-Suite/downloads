@@ -58,7 +58,15 @@
       "summary": "Turns PNG, JPG and other images into clean SVG, PDF, EPS or DXF files on your own PC",
       "platform": "Windows PC, any browser",
       "order": 4,
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "1.0.1",
+          "file": "Vectorforge-1.0.1.zip",
+          "size": 82122582,
+          "sha256": "afaf01092efc849e2fbf45ae7f2f7074bafcf302400d52eef9f6c556dd5d0d08",
+          "date": "26 Dec 2026"
+        }
+      }
     },
     "vidpull": {
       "id": "vidpull",
