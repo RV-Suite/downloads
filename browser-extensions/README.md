@@ -12,13 +12,15 @@ Small add-ons for Chrome, Edge or Brave. They add a button to your browser and w
 
 ## How to install
 
-1. Download the zip and extract it to a folder you will keep.
+1. Click **⬇** next to the extension and extract the zip to a place you will keep.
 2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the folder.
+3. Click **Load unpacked** and choose the extension's folder.
+
+Browser extensions don't have an `.exe` file. `HOW TO INSTALL.txt` in the zip explains every step.
 
 ## Extensions that belong to another app
 
-These only work together with their Windows application, so you download them from that app's page.
+These only work together with their Windows application, so they come with that app's download.
 
 | Extension | Works with | What it adds |
 |---|---|---|

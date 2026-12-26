@@ -13,7 +13,7 @@ Tools you use inside your web browser. You install them once on your PC, and the
 
 ## How they work
 
-1. Download and run the installer on your Windows PC.
+1. Click **⬇** next to the app, extract the zip and double-click the Setup file inside.
 2. Start the app from the Start menu. It opens as a page in your browser.
 
 The app runs on your own PC, so there is no website to sign up for. Keep it running while you use the page.

@@ -36,15 +36,13 @@ Small add-ons for Chrome, Edge or Brave. They add a button to your browser and w
 | [**VidPull**](browser-extensions/vidpull) | Finds the videos and audio on a page and saves them | Chrome, Edge, Brave | Coming soon |
 <!-- downloads:end -->
 
-## How to download
+## How to install
 
-1. Click an app's name to see what it does.
-2. On its page, pick a file under **Download**.
-3. Follow the install guide on the same page.
+1. Click **⬇** next to the app. A zip file downloads.
+2. Right-click the zip and choose **Extract All**.
+3. Open **HOW TO INSTALL.txt** in the new folder and follow the steps. For most apps you just double-click the Setup file.
 
-**Latest** is the version for everyday use. **Preview** is for trying new features early.
-
-Windows may warn you the first time you open an app, because the files aren't code-signed. Each release has a `SHA256SUMS.txt` file, so you can check that your download is complete.
+You always get the latest version here. Windows may warn you the first time you open an app, because the files aren't code-signed.
 
 ## Found a problem?
 

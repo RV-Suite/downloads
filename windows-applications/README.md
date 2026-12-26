@@ -13,7 +13,7 @@ Programs you install on your PC. They open in their own window, like any other W
 
 ## How to install
 
-1. Open an app's page and download its installer or zip.
-2. Follow the install guide on that page. Each app opens in its own window or bar and has a Start menu shortcut.
+1. Click **⬇** next to the app and extract the zip.
+2. Double-click the Setup file inside. `HOW TO INSTALL.txt` in the same folder explains every step.
 
 Both apps need Windows 10 or 11 (64-bit).
