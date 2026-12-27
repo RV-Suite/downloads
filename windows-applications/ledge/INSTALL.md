@@ -11,10 +11,12 @@ You need Windows 10 or 11 (64-bit). You don't need admin rights or .NET.
 
 ## Add an extension
 
-The installer already has 30 extensions. Counter, Tasks and Video editor come as separate files, and Focus timer has a newer file.
+The installer already has 30 extensions. Counter, Tasks and Video editor are separate downloads, and Focus timer has a newer version there.
 
-1. Download the `.ledgeext` file from the Extensions list on the [Ledge page](README.md#download).
-2. In Ledge, open **Settings › Extensions › Install from file** and choose it.
+1. Download the extension's zip from the [extensions folder](extensions) and extract it.
+2. Double-click the `.ledgeext` file inside. Ledge opens and asks you to confirm.
+
+If double-clicking doesn't work, open **Settings › Extensions › Install from file** in Ledge and choose the same file.
 
 ## Connect Chrome or Edge
 

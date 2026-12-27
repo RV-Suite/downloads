@@ -11,207 +11,297 @@
         "preview": {
           "version": "3.0.0_preview13",
           "file": "Ledge-3.0.0_preview13.zip",
-          "size": 52192972,
-          "sha256": "aacff37864ff8acee30a66af0560c3f0bf35ba58934f86909464e102c4529374",
+          "size": 52193882,
+          "sha256": "9c010b52b8aceee040607493c48bc229c84907ef798bb18e78bba20f51ad8d78",
           "date": "27 Dec 2026",
           "extensions": [
             {
+              "kind": "all",
+              "name": "All Ledge extensions",
+              "version": "3.0.0_preview13",
+              "about": "All 33 extensions in one zip",
+              "file": "All-Ledge-Extensions-3.0.0_preview13.zip",
+              "size": 866768
+            },
+            {
+              "kind": "app",
               "name": "Browser companion",
               "version": "1.4.0",
-              "file": "ledge.downloads-1.4.0.ledgeext",
-              "size": 52789
+              "about": "Works with the Ledge Companion extension for Chrome and Edge: your downloads in one place (pause, resume, cancel, retry, open, history) and your Password Wallet logins suggested under sign-in boxes.",
+              "file": "Browser-companion-1.4.0.zip",
+              "size": 52647
             },
             {
+              "kind": "app",
               "name": "Browser zoom",
               "version": "1.0.0",
-              "file": "ledge.browserzoom-1.0.0.ledgeext",
-              "size": 4140
+              "about": "Zoom buttons while a browser is in front",
+              "file": "Browser-zoom-1.0.0.zip",
+              "size": 4714
             },
             {
+              "kind": "app",
               "name": "Clipboard history",
               "version": "1.1.0",
-              "file": "ledge.clipboard-1.1.0.ledgeext",
-              "size": 14079
+              "about": "Everything you copied: text, links, colours, pictures and files. Search, pin and paste back",
+              "file": "Clipboard-history-1.1.0.zip",
+              "size": 14643
             },
             {
+              "kind": "app",
               "name": "Clock & calendar",
               "version": "1.0.0",
-              "file": "ledge.calendar-1.0.0.ledgeext",
-              "size": 6270
+              "about": "Clock and calendar, with upcoming events",
+              "file": "Clock-and-calendar-1.0.0.zip",
+              "size": 6838
             },
             {
+              "kind": "app",
               "name": "Color picker",
               "version": "1.1.0",
-              "file": "ledge.colorpicker-1.1.0.ledgeext",
-              "size": 6149
+              "about": "Pick any colour on screen and copy it as HEX, RGB or HSL",
+              "file": "Color-picker-1.1.0.zip",
+              "size": 6722
             },
             {
+              "kind": "app",
               "name": "Copy Deck",
               "version": "1.1.0",
-              "file": "ledge.copydeck-1.1.0.ledgeext",
-              "size": 28505
+              "about": "Collect several copies and paste them one after another",
+              "file": "Copy-Deck-1.1.0.zip",
+              "size": 29053
             },
             {
+              "kind": "app",
               "name": "Counter",
               "version": "1.1.0",
-              "file": "ledge.counter-1.1.0.ledgeext",
-              "size": 41780
+              "about": "Count finished work items over a timed session and see your pace, like 14 in the last 5 minutes",
+              "file": "Counter-1.1.0.zip",
+              "size": 42298
             },
             {
+              "kind": "app",
               "name": "Currency converter",
               "version": "1.1.0",
-              "file": "ledge.currency-1.1.0.ledgeext",
-              "size": 14405
+              "about": "Live and offline currency rates, favourites and history",
+              "file": "Currency-converter-1.1.0.zip",
+              "size": 14967
             },
             {
+              "kind": "app",
               "name": "Developer tools",
               "version": "1.0.0",
-              "file": "ledge.devtools-1.0.0.ledgeext",
-              "size": 4682
+              "about": "JSON, YAML, XML, Base64, URL/HTML encoding, hashes, GUIDs, Unix time",
+              "file": "Developer-tools-1.0.0.zip",
+              "size": 5250
             },
             {
+              "kind": "app",
               "name": "File tools",
               "version": "1.1.0",
-              "file": "ledge.files-1.1.0.ledgeext",
-              "size": 8222
+              "about": "Zip, PDF and text-file tools for files you drop",
+              "file": "File-tools-1.1.0.zip",
+              "size": 8773
             },
             {
+              "kind": "app",
               "name": "Find in text",
               "version": "1.0.0",
-              "file": "ledge.finder-1.0.0.ledgeext",
-              "size": 6374
+              "about": "Find words in long text",
+              "file": "Find-in-text-1.0.0.zip",
+              "size": 6935
             },
             {
+              "kind": "app",
               "name": "Focus timer",
               "version": "1.1.0",
-              "file": "ledge.focustimer-1.1.0.ledgeext",
-              "size": 29832
+              "about": "Focus timer with short and long breaks, and strict focus: only your chosen apps and sites during focus rounds",
+              "file": "Focus-timer-1.1.0.zip",
+              "size": 30393
             },
             {
+              "kind": "app",
               "name": "Image tools",
               "version": "1.2.0",
-              "file": "ledge.imagetools-1.2.0.ledgeext",
-              "size": 18841
+              "about": "Resize, convert and crop pictures; edit with layers, text, shapes and Magic Eraser",
+              "file": "Image-tools-1.2.0.zip",
+              "size": 19426
             },
             {
+              "kind": "app",
               "name": "Keep Awake",
               "version": "1.1.0",
-              "file": "ledge.keepawake-1.1.0.ledgeext",
-              "size": 11881
+              "about": "Keep the PC awake for a while, until a time, or while an app runs",
+              "file": "Keep-Awake-1.1.0.zip",
+              "size": 12442
             },
             {
+              "kind": "app",
               "name": "Launcher",
               "version": "1.0.0",
-              "file": "ledge.launcher-1.0.0.ledgeext",
-              "size": 21613
+              "about": "App Groups open apps, files, links and tools with one click; Tab Groups put up to 5 tools in one tab",
+              "file": "Launcher-1.0.0.zip",
+              "size": 22184
             },
             {
+              "kind": "browser",
+              "name": "Ledge Companion for Chrome",
+              "version": "1.4.0",
+              "about": "Sends browser downloads and password suggestions to Ledge",
+              "file": "Ledge-Companion-for-Chrome-1.4.0.zip",
+              "size": 22475
+            },
+            {
+              "kind": "browser",
+              "name": "Ledge Companion for Edge",
+              "version": "1.4.0",
+              "about": "Sends browser downloads and password suggestions to Ledge",
+              "file": "Ledge-Companion-for-Edge-1.4.0.zip",
+              "size": 22429
+            },
+            {
+              "kind": "app",
               "name": "Link tools",
               "version": "1.1.0",
-              "file": "ledge.links-1.1.0.ledgeext",
-              "size": 7231
+              "about": "Open links in any browser, shorten them, make QR codes",
+              "file": "Link-tools-1.1.0.zip",
+              "size": 7787
             },
             {
+              "kind": "app",
               "name": "My commands",
               "version": "1.0.0",
-              "file": "ledge.commands-1.0.0.ledgeext",
-              "size": 5257
+              "about": "Run your saved commands and scripts",
+              "file": "My-commands-1.0.0.zip",
+              "size": 5824
             },
             {
+              "kind": "app",
               "name": "Now playing",
               "version": "1.0.0",
-              "file": "ledge.media-1.0.0.ledgeext",
-              "size": 5000
+              "about": "What's playing, with previous, play/pause and next",
+              "file": "Now-playing-1.0.0.zip",
+              "size": 5560
             },
             {
+              "kind": "app",
               "name": "Password Wallet",
               "version": "1.2.1",
-              "file": "ledge.wallet-1.2.1.ledgeext",
-              "size": 56352
+              "about": "Passwords kept on this PC, encrypted with your master password (AES-256-GCM). Import from Chrome and Edge, search, copy, organise in folders. Locks itself when you're away; Windows Hello or your Windows password opens it between main passwords.",
+              "file": "Password-Wallet-1.2.1.zip",
+              "size": 56955
             },
             {
+              "kind": "app",
               "name": "Reminders",
               "version": "1.1.0",
-              "file": "ledge.reminders-1.1.0.ledgeext",
-              "size": 10938
+              "about": "Quick reminders with a countdown on the bar, and full alarms",
+              "file": "Reminders-1.1.0.zip",
+              "size": 11489
             },
             {
+              "kind": "app",
               "name": "Screen recording",
               "version": "1.3.0",
-              "file": "ledge.recording-1.3.0.ledgeext",
-              "size": 23264
+              "about": "Record an area, a window or a screen, with sound, pause and resume",
+              "file": "Screen-recording-1.3.0.zip",
+              "size": 23845
             },
             {
+              "kind": "app",
               "name": "Screen ruler",
               "version": "1.0.0",
-              "file": "ledge.ruler-1.0.0.ledgeext",
-              "size": 14543
+              "about": "A ruler on the screen in px, mm, cm or inches, with markers and calibration",
+              "file": "Screen-ruler-1.0.0.zip",
+              "size": 15098
             },
             {
+              "kind": "app",
               "name": "Screen text",
               "version": "1.2.0",
-              "file": "ledge.screentext-1.2.0.ledgeext",
-              "size": 10983
+              "about": "Read text from any part of the screen; straightens tilted text",
+              "file": "Screen-text-1.2.0.zip",
+              "size": 11543
             },
             {
+              "kind": "app",
               "name": "Screenshot",
               "version": "1.2.0",
-              "file": "ledge.screenshot-1.2.0.ledgeext",
-              "size": 9585
+              "about": "Area, window, screen, free-draw and multi-area screenshots, with a gallery",
+              "file": "Screenshot-1.2.0.zip",
+              "size": 10151
             },
             {
+              "kind": "app",
               "name": "Secure Notes",
               "version": "1.2.0",
-              "file": "ledge.notes-1.2.0.ledgeext",
-              "size": 62857
+              "about": "Notes with pictures that open without a password. Lock single notes or the whole tool: Windows Hello or your Windows password opens them, with the Password Wallet's main password (or a Notes password) every few days. Folders, pins, search.",
+              "file": "Secure-Notes-1.2.0.zip",
+              "size": 63444
             },
             {
+              "kind": "app",
               "name": "Selected text",
               "version": "1.1.0",
-              "file": "ledge.selectedtext-1.1.0.ledgeext",
-              "size": 9351
+              "about": "Actions for text you select in any app",
+              "file": "Selected-text-1.1.0.zip",
+              "size": 9921
             },
             {
+              "kind": "app",
               "name": "System performance",
               "version": "1.0.0",
-              "file": "ledge.performance-1.0.0.ledgeext",
-              "size": 5167
+              "about": "CPU, memory and GPU use with one-minute graphs",
+              "file": "System-performance-1.0.0.zip",
+              "size": 5743
             },
             {
+              "kind": "app",
               "name": "Tasks",
               "version": "1.1.1",
-              "file": "ledge.tasks-1.1.1.ledgeext",
-              "size": 163295
+              "about": "Projects, sections, tasks and subtasks with your own statuses and categories, start and end times, alarms, rich notes, links between tasks, a board view and calendar sync.",
+              "file": "Tasks-1.1.1.zip",
+              "size": 163218
             },
             {
+              "kind": "app",
               "name": "Teams meeting",
               "version": "1.0.0",
-              "file": "ledge.meeting-1.0.0.ledgeext",
-              "size": 6884
+              "about": "Teams meeting controls: mute, camera, hand, reactions, leave",
+              "file": "Teams-meeting-1.0.0.zip",
+              "size": 7445
             },
             {
+              "kind": "app",
               "name": "Text tools",
               "version": "1.1.0",
-              "file": "ledge.texttools-1.1.0.ledgeext",
-              "size": 5461
+              "about": "Change case, clean up lines, count words, optional AI writing",
+              "file": "Text-tools-1.1.0.zip",
+              "size": 6020
             },
             {
+              "kind": "app",
               "name": "Unit & currency converter",
               "version": "1.0.0",
-              "file": "ledge.units-1.0.0.ledgeext",
-              "size": 7574
+              "about": "Units and 150+ currencies, from typed or copied text",
+              "file": "Unit-and-currency-converter-1.0.0.zip",
+              "size": 8144
             },
             {
+              "kind": "app",
               "name": "Upcoming meetings",
               "version": "1.1.0",
-              "file": "ledge.meetings-1.1.0.ledgeext",
-              "size": 8418
+              "about": "Upcoming meetings with Join buttons",
+              "file": "Upcoming-meetings-1.1.0.zip",
+              "size": 8989
             },
             {
+              "kind": "app",
               "name": "Video editor",
               "version": "1.3.0",
-              "file": "ledge.video-1.3.0.ledgeext",
-              "size": 182814
+              "about": "Cut, crop and join videos; add text, blur, logos and zoom as layers; capture frames; export MP4, WebM, GIF, sound or a ZIP of pictures",
+              "file": "Video-editor-1.3.0.zip",
+              "size": 182993
             }
           ]
         }
