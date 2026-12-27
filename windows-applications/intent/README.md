@@ -13,7 +13,7 @@ Choose how each app connects on Windows. Send some programs, Chrome profiles, ta
 <!-- downloads:start -->
 ### [⬇ Download Intent 0.4.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/Intent-0.4.0.zip)
 
-Latest version · 26 Dec 2026 · 55.9 MB · zip file
+Latest version · 27 Dec 2026 · 55.9 MB · zip file
 
 1. Download the zip and extract it: right-click it, then **Extract All**.
 2. Open **HOW TO INSTALL.txt** and follow the steps.
@@ -22,9 +22,13 @@ Latest version · 26 Dec 2026 · 55.9 MB · zip file
 
 SHA-256:
 
-- `Intent-0.4.0.zip`: `2ca68c9be07243ec273504626fa6dfc08d7f28015eafa2d467b5da6f611d1ba5`
+- `Intent-0.4.0.zip`: `ff56ba4945bcf76de4f9bd6d2b8cc2435f3077f339c31c5d6b46f475e4667678`
 
 </details>
+
+### Extensions
+
+**[See and download each extension](https://github.com/RV-Suite/downloads/tree/main/windows-applications/intent/extensions)**. Every extension is a zip with its own **HOW TO INSTALL.txt**.
 <!-- downloads:end -->
 
 [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
