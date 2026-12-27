@@ -17,3 +17,10 @@ Programs you install on your PC. They open in their own window, like any other W
 2. Double-click the Setup file inside. `HOW TO INSTALL.txt` in the same folder explains every step.
 
 Both apps need Windows 10 or 11 (64-bit).
+
+## Extensions
+
+Extra tools for these apps. Each one is a zip with its own instructions.
+
+- [Ledge extensions](ledge/extensions)
+- [Intent extension for Chrome](intent/extensions)

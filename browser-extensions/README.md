@@ -20,9 +20,9 @@ Browser extensions don't have an `.exe` file. `HOW TO INSTALL.txt` in the zip ex
 
 ## Extensions that belong to another app
 
-These only work together with their Windows application, so they come with that app's download.
+These need their Windows application on your PC. Each one is a zip with its own instructions.
 
-| Extension | Works with | What it adds |
-|---|---|---|
-| Ledge Companion | [Ledge](../windows-applications/ledge) | Browser downloads and password suggestions in Ledge |
-| Intent for Chrome | [Intent](../windows-applications/intent) | Routes for Chrome profiles, tab groups and sites |
+| Extension | Works with | What it adds | Download |
+|---|---|---|---|
+| Ledge Companion for Chrome and Edge | [Ledge](../windows-applications/ledge) | Browser downloads and password suggestions in Ledge | [Open the folder](../windows-applications/ledge/extensions) |
+| Intent for Chrome | [Intent](../windows-applications/intent) | Routes for Chrome profiles, tab groups and sites | [Open the folder](../windows-applications/intent/extensions) |
