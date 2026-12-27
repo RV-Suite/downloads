@@ -1,5 +1,11 @@
 # What changed in Ledge
 
+## 3.0.0 preview 13 - 2026-12-25 (in development, not tested on Windows)
+
+Not a finished release. Includes everything in preview 12.
+- Screen text and Screenshot: text along a curve is now read when you draw a polygon or a free-hand shape around it.
+- Several areas close together are no longer read or captured twice, and free-hand screenshots keep their shape.
+
 ## 3.0.0 preview 12 - 2026-12-22 (in development, not tested on Windows)
 
 Not a finished release. Includes previews 10 and 11.

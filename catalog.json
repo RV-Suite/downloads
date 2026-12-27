@@ -8,12 +8,212 @@
       "platform": "Windows 10, 11",
       "order": 1,
       "channels": {
-        "stable": {
-          "version": "2.9.0_UI1",
-          "file": "Ledge-2.9.0_UI1.zip",
-          "size": 51761377,
-          "sha256": "93d46458f87a8a4f93b042bc3cc92ce05d8351a9abfc653854440752847c13ca",
-          "date": "26 Dec 2026"
+        "preview": {
+          "version": "3.0.0_preview13",
+          "file": "Ledge-3.0.0_preview13.zip",
+          "size": 52192972,
+          "sha256": "aacff37864ff8acee30a66af0560c3f0bf35ba58934f86909464e102c4529374",
+          "date": "27 Dec 2026",
+          "extensions": [
+            {
+              "name": "Browser companion",
+              "version": "1.4.0",
+              "file": "ledge.downloads-1.4.0.ledgeext",
+              "size": 52789
+            },
+            {
+              "name": "Browser zoom",
+              "version": "1.0.0",
+              "file": "ledge.browserzoom-1.0.0.ledgeext",
+              "size": 4140
+            },
+            {
+              "name": "Clipboard history",
+              "version": "1.1.0",
+              "file": "ledge.clipboard-1.1.0.ledgeext",
+              "size": 14079
+            },
+            {
+              "name": "Clock & calendar",
+              "version": "1.0.0",
+              "file": "ledge.calendar-1.0.0.ledgeext",
+              "size": 6270
+            },
+            {
+              "name": "Color picker",
+              "version": "1.1.0",
+              "file": "ledge.colorpicker-1.1.0.ledgeext",
+              "size": 6149
+            },
+            {
+              "name": "Copy Deck",
+              "version": "1.1.0",
+              "file": "ledge.copydeck-1.1.0.ledgeext",
+              "size": 28505
+            },
+            {
+              "name": "Counter",
+              "version": "1.1.0",
+              "file": "ledge.counter-1.1.0.ledgeext",
+              "size": 41780
+            },
+            {
+              "name": "Currency converter",
+              "version": "1.1.0",
+              "file": "ledge.currency-1.1.0.ledgeext",
+              "size": 14405
+            },
+            {
+              "name": "Developer tools",
+              "version": "1.0.0",
+              "file": "ledge.devtools-1.0.0.ledgeext",
+              "size": 4682
+            },
+            {
+              "name": "File tools",
+              "version": "1.1.0",
+              "file": "ledge.files-1.1.0.ledgeext",
+              "size": 8222
+            },
+            {
+              "name": "Find in text",
+              "version": "1.0.0",
+              "file": "ledge.finder-1.0.0.ledgeext",
+              "size": 6374
+            },
+            {
+              "name": "Focus timer",
+              "version": "1.1.0",
+              "file": "ledge.focustimer-1.1.0.ledgeext",
+              "size": 29832
+            },
+            {
+              "name": "Image tools",
+              "version": "1.2.0",
+              "file": "ledge.imagetools-1.2.0.ledgeext",
+              "size": 18841
+            },
+            {
+              "name": "Keep Awake",
+              "version": "1.1.0",
+              "file": "ledge.keepawake-1.1.0.ledgeext",
+              "size": 11881
+            },
+            {
+              "name": "Launcher",
+              "version": "1.0.0",
+              "file": "ledge.launcher-1.0.0.ledgeext",
+              "size": 21613
+            },
+            {
+              "name": "Link tools",
+              "version": "1.1.0",
+              "file": "ledge.links-1.1.0.ledgeext",
+              "size": 7231
+            },
+            {
+              "name": "My commands",
+              "version": "1.0.0",
+              "file": "ledge.commands-1.0.0.ledgeext",
+              "size": 5257
+            },
+            {
+              "name": "Now playing",
+              "version": "1.0.0",
+              "file": "ledge.media-1.0.0.ledgeext",
+              "size": 5000
+            },
+            {
+              "name": "Password Wallet",
+              "version": "1.2.1",
+              "file": "ledge.wallet-1.2.1.ledgeext",
+              "size": 56352
+            },
+            {
+              "name": "Reminders",
+              "version": "1.1.0",
+              "file": "ledge.reminders-1.1.0.ledgeext",
+              "size": 10938
+            },
+            {
+              "name": "Screen recording",
+              "version": "1.3.0",
+              "file": "ledge.recording-1.3.0.ledgeext",
+              "size": 23264
+            },
+            {
+              "name": "Screen ruler",
+              "version": "1.0.0",
+              "file": "ledge.ruler-1.0.0.ledgeext",
+              "size": 14543
+            },
+            {
+              "name": "Screen text",
+              "version": "1.2.0",
+              "file": "ledge.screentext-1.2.0.ledgeext",
+              "size": 10983
+            },
+            {
+              "name": "Screenshot",
+              "version": "1.2.0",
+              "file": "ledge.screenshot-1.2.0.ledgeext",
+              "size": 9585
+            },
+            {
+              "name": "Secure Notes",
+              "version": "1.2.0",
+              "file": "ledge.notes-1.2.0.ledgeext",
+              "size": 62857
+            },
+            {
+              "name": "Selected text",
+              "version": "1.1.0",
+              "file": "ledge.selectedtext-1.1.0.ledgeext",
+              "size": 9351
+            },
+            {
+              "name": "System performance",
+              "version": "1.0.0",
+              "file": "ledge.performance-1.0.0.ledgeext",
+              "size": 5167
+            },
+            {
+              "name": "Tasks",
+              "version": "1.1.1",
+              "file": "ledge.tasks-1.1.1.ledgeext",
+              "size": 163295
+            },
+            {
+              "name": "Teams meeting",
+              "version": "1.0.0",
+              "file": "ledge.meeting-1.0.0.ledgeext",
+              "size": 6884
+            },
+            {
+              "name": "Text tools",
+              "version": "1.1.0",
+              "file": "ledge.texttools-1.1.0.ledgeext",
+              "size": 5461
+            },
+            {
+              "name": "Unit & currency converter",
+              "version": "1.0.0",
+              "file": "ledge.units-1.0.0.ledgeext",
+              "size": 7574
+            },
+            {
+              "name": "Upcoming meetings",
+              "version": "1.1.0",
+              "file": "ledge.meetings-1.1.0.ledgeext",
+              "size": 8418
+            },
+            {
+              "name": "Video editor",
+              "version": "1.3.0",
+              "file": "ledge.video-1.3.0.ledgeext",
+              "size": 182814
+            }
+          ]
         }
       }
     },

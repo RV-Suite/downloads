@@ -9,6 +9,13 @@ You need Windows 10 or 11 (64-bit). You don't need admin rights or .NET.
 3. Double-click `Ledge-Setup.exe`. If Windows says *"Windows protected your PC"*, click **More info**, then **Run anyway**. This appears because the app isn't code-signed.
 4. The bar appears at the bottom of your screen.
 
+## Add an extension
+
+The installer already has 30 extensions. Counter, Tasks and Video editor come as separate files, and Focus timer has a newer file.
+
+1. Download the `.ledgeext` file from the Extensions list on the [Ledge page](README.md#download).
+2. In Ledge, open **Settings › Extensions › Install from file** and choose it.
+
 ## Connect Chrome or Edge
 
 Needed for the Downloads tool and password suggestions.
