@@ -1,5 +1,17 @@
 # What changed in Ledge
 
+## 3.1.0 - 2026-12-27 (still being tested, not tried on Windows yet)
+
+Includes everything from the 3.0.0 previews.
+- **Copy Deck**: decks you clear or delete wait in a Deck Bin, clearing after a paste can wait, and the list scrolls to the newest copy and while you drag.
+- **Clipboard history**: decks show as cards, copied items have a big preview on the bar, and Ledge can bring in items from Windows clipboard history (Win+V).
+- **Side window**: pin it to keep its space, or unpin it so it closes to a small tab at the screen edge.
+- **Dark mode** everywhere: the bar, side window, dialogs, picture editor and every extension, also when Windows changes while Ledge runs.
+- Windows fit small and scaled screens and come back after a screen change. Fix: closing the picture editor right after an edit could close Ledge.
+- Long help texts are behind an information icon.
+- Newer than in the installer, as separate files: **Copy Deck 1.3.0** (list or grid) and **Screen text 1.4.0** (click the text you want in pictures or on the live screen). Both need Ledge 3.1.0.
+- Extensions you install separately: Counter 1.1.1, Tasks 1.1.2 and Video editor 1.3.1, all with dark mode.
+
 ## 3.0.0 preview 13 - 2026-12-25 (in development, not tested on Windows)
 
 Not a finished release. Includes everything in preview 12.

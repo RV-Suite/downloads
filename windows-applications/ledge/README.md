@@ -9,9 +9,9 @@ A bar that sits on any edge of your Windows screen, or floats, and keeps everyda
 ## Download
 
 <!-- downloads:start -->
-### [⬇ Download Ledge 3.0.0_preview13](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-3.0.0_preview13.zip)
+### [⬇ Download Ledge 3.1.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-3.1.0.zip)
 
-Latest version (preview, still being tested) · 27 Dec 2026 · 49.8 MB · zip file
+Latest version (preview, still being tested) · 28 Dec 2026 · 49.9 MB · zip file
 
 1. Download the zip and extract it: right-click it, then **Extract All**.
 2. Open **HOW TO INSTALL.txt** and follow the steps.
@@ -20,7 +20,7 @@ Latest version (preview, still being tested) · 27 Dec 2026 · 49.8 MB · zip fi
 
 SHA-256:
 
-- `Ledge-3.0.0_preview13.zip`: `9c010b52b8aceee040607493c48bc229c84907ef798bb18e78bba20f51ad8d78`
+- `Ledge-3.1.0.zip`: `76854bfe4f0b2cc1b0dfe150a2de4abe7868e0aa7356a5f832fd747c8cbb1315`
 
 </details>
 
@@ -28,10 +28,10 @@ SHA-256:
 
 **[See and download each extension](https://github.com/RV-Suite/downloads/tree/main/windows-applications/ledge/extensions)**. Every extension is a zip with its own **HOW TO INSTALL.txt**.
 
-**[⬇ All Ledge extensions](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/All-Ledge-Extensions-3.0.0_preview13.zip)** (846 KB) puts all of them in one zip.
+**[⬇ All Ledge extensions](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/All-Ledge-Extensions-3.1.0.zip)** (912 KB) puts all of them in one zip.
 <!-- downloads:end -->
 
-The zip has one installer with 30 extensions included. Counter, Tasks and Video editor are separate downloads in the [extensions folder](extensions). [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
+The zip has one installer with 30 extensions included. Counter, Tasks and Video editor are separate downloads in the [extensions folder](extensions). Copy Deck 1.3.0 and Screen text 1.4.0 there are newer than the ones in the installer, so install those two files after Ledge. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
 
 ## What you get
 
