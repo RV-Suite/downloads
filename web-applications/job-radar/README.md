@@ -11,9 +11,9 @@ Describe the job you want, and Job Radar searches job boards and company career 
 ## Download
 
 <!-- downloads:start -->
-### [⬇ Download Job Radar 1.9.0](https://github.com/RV-Suite/downloads/raw/main/web-applications/job-radar/Job-Radar-1.9.0.zip)
+### [⬇ Download Job Radar 1.9.1](https://github.com/RV-Suite/downloads/raw/main/web-applications/job-radar/Job-Radar-1.9.1.zip)
 
-Latest version · 26 Dec 2026 · 719 KB · zip file
+Latest version · 29 Dec 2026 · 10.3 MB · zip file
 
 1. Download the zip and extract it: right-click it, then **Extract All**.
 2. Open **HOW TO INSTALL.txt** and follow the steps.
@@ -22,7 +22,7 @@ Latest version · 26 Dec 2026 · 719 KB · zip file
 
 SHA-256:
 
-- `Job-Radar-1.9.0.zip`: `d2fc63741cb63d3c5e9145d3a96ef7beda1263c6bd38cddb329af46b004d7da7`
+- `Job-Radar-1.9.1.zip`: `12654b3682f854032dc58e6a24ba7040ae8460a515219b3eeaacbf0bfd1ffcb1`
 
 </details>
 <!-- downloads:end -->
@@ -38,6 +38,6 @@ SHA-256:
 
 ## Good to know
 
-- It runs on your own Windows PC and opens in your browser.
+- It runs on your own Windows PC and opens in your browser. You don't need to install Python or anything else.
 - It never applies to jobs for you, and it never logs in to job sites.
 - Your Gmail app password is stored encrypted on your PC.

@@ -343,11 +343,11 @@
       "order": 3,
       "channels": {
         "stable": {
-          "version": "1.9.0",
-          "file": "Job-Radar-1.9.0.zip",
-          "size": 736175,
-          "sha256": "d2fc63741cb63d3c5e9145d3a96ef7beda1263c6bd38cddb329af46b004d7da7",
-          "date": "26 Dec 2026"
+          "version": "1.9.1",
+          "file": "Job-Radar-1.9.1.zip",
+          "size": 10822127,
+          "sha256": "12654b3682f854032dc58e6a24ba7040ae8460a515219b3eeaacbf0bfd1ffcb1",
+          "date": "29 Dec 2026"
         }
       }
     },

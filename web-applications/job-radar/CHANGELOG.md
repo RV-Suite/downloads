@@ -1,5 +1,9 @@
 # What changed in Job Radar
 
+## 1.9.1 — 29 Dec 2026
+- You no longer need Python. Everything is inside the installer.
+- Updating keeps your searches, settings, reports and schedules.
+
 ## 1.9.0 — 12 Oct 2026
 - First public edition, with its own installer.
 
