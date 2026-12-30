@@ -1,5 +1,20 @@
 # What changed in Ledge
 
+## 3.3.0 - 2026-12-30 (still being tested, not tried on Windows yet)
+
+- **Settings › Updates**: check for updates for Ledge and every extension, and choose if they install by themselves.
+- **Add extensions** from a link, a folder or an archive (ZIP, RAR, 7z, TAR and others).
+- Ledge downloads the files an extension needs, such as FFmpeg for the Video editor, after asking you.
+- **Image tools 1.5.0**: Enhance makes pictures bigger and clearer with AI, on your PC.
+- **Copy Deck 1.4.1**: the grid shows two boxes per row in a narrow side window. The side window has fewer buttons at the top and can be narrower.
+
+## 3.2.0 - 2026-12-29 (not published here on its own, included in 3.3.0)
+
+- **Circle menu**: hold or right-click to get the actions in a circle. One setting turns it off.
+- **Widgets and floating cards** that tuck away at the screen edge.
+- **Number tools** (was Units): a calculator with conversions. **Link tools**: a studio for QR codes and small pages.
+- New extensions you install separately: **Drop Ring**, **Work desks** and **Display and sound**. Teams meeting is now part of Meetings.
+
 ## 3.1.0 - 2026-12-27 (still being tested, not tried on Windows yet)
 
 Includes everything from the 3.0.0 previews.

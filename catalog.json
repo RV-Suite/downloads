@@ -9,299 +9,353 @@
       "order": 1,
       "channels": {
         "preview": {
-          "version": "3.1.0",
-          "file": "Ledge-3.1.0.zip",
-          "size": 52303033,
-          "sha256": "76854bfe4f0b2cc1b0dfe150a2de4abe7868e0aa7356a5f832fd747c8cbb1315",
-          "date": "28 Dec 2026",
+          "version": "3.3.0",
+          "file": "Ledge-3.3.0.zip",
+          "size": 54881015,
+          "sha256": "1a1ab68c440711b0687595cb031952b5525b1975c719f645b3f3989ece4946bc",
+          "date": "30 Dec 2026",
           "extensions": [
             {
               "kind": "all",
               "name": "All Ledge extensions",
-              "version": "3.1.0",
-              "about": "All 33 extensions in one zip",
-              "file": "All-Ledge-Extensions-3.1.0.zip",
-              "size": 933395
+              "version": "3.3.0",
+              "about": "All 35 extensions in one zip",
+              "folder": "",
+              "file": "All-Ledge-Extensions-3.3.0.zip",
+              "size": 4589919
             },
             {
               "kind": "app",
               "name": "Browser companion",
-              "version": "1.4.1",
+              "version": "1.5.1",
               "about": "Works with the Ledge Companion extension for Chrome and Edge: your downloads in one place (pause, resume, cancel, retry, open, history) and your Password Wallet logins suggested under sign-in boxes.",
-              "file": "Browser-companion-1.4.1.zip",
-              "size": 52734
+              "folder": "Browser-companion",
+              "file": "Browser-companion-1.5.1.zip",
+              "size": 68101
             },
             {
               "kind": "app",
               "name": "Browser zoom",
-              "version": "1.0.0",
+              "version": "1.1.1",
               "about": "Zoom buttons while a browser is in front",
-              "file": "Browser-zoom-1.0.0.zip",
-              "size": 4688
+              "folder": "Browser-zoom",
+              "file": "Browser-zoom-1.1.1.zip",
+              "size": 5278
             },
             {
               "kind": "app",
               "name": "Clipboard history",
-              "version": "1.2.0",
+              "version": "1.3.1",
               "about": "Everything you copied: text, links, colours, pictures and files. Search, pin and paste back",
-              "file": "Clipboard-history-1.2.0.zip",
-              "size": 23956
+              "folder": "Clipboard-history",
+              "file": "Clipboard-history-1.3.1.zip",
+              "size": 50298
             },
             {
               "kind": "app",
               "name": "Clock & calendar",
-              "version": "1.0.1",
+              "version": "1.1.1",
               "about": "Clock and calendar, with upcoming events",
-              "file": "Clock-and-calendar-1.0.1.zip",
-              "size": 6868
+              "folder": "Clock-and-calendar",
+              "file": "Clock-and-calendar-1.1.1.zip",
+              "size": 8440
             },
             {
               "kind": "app",
               "name": "Color picker",
-              "version": "1.1.1",
-              "about": "Pick any colour on screen and copy it as HEX, RGB or HSL",
-              "file": "Color-picker-1.1.1.zip",
-              "size": 6717
+              "version": "1.2.1",
+              "about": "Pick any colour on screen and copy it in 8 formats, check contrast, keep palettes",
+              "folder": "Color-picker",
+              "file": "Color-picker-1.2.1.zip",
+              "size": 33380
             },
             {
               "kind": "app",
               "name": "Copy Deck",
-              "version": "1.3.0",
+              "version": "1.4.1",
               "about": "Collect several copies and paste them one after another",
-              "file": "Copy-Deck-1.3.0.zip",
-              "size": 39309
+              "folder": "Copy-Deck",
+              "file": "Copy-Deck-1.4.1.zip",
+              "size": 63207
             },
             {
               "kind": "app",
               "name": "Counter",
-              "version": "1.1.1",
+              "version": "1.2.1",
               "about": "Count finished work items over a timed session and see your pace, like 14 in the last 5 minutes",
-              "file": "Counter-1.1.1.zip",
-              "size": 42386
+              "folder": "Counter",
+              "file": "Counter-1.2.1.zip",
+              "size": 45306
             },
             {
               "kind": "app",
               "name": "Currency converter",
-              "version": "1.1.0",
+              "version": "1.2.1",
               "about": "Live and offline currency rates, favourites and history",
-              "file": "Currency-converter-1.1.0.zip",
-              "size": 14950
+              "folder": "Currency-converter",
+              "file": "Currency-converter-1.2.1.zip",
+              "size": 17466
             },
             {
               "kind": "app",
               "name": "Developer tools",
-              "version": "1.0.0",
+              "version": "1.1.1",
               "about": "JSON, YAML, XML, Base64, URL/HTML encoding, hashes, GUIDs, Unix time",
-              "file": "Developer-tools-1.0.0.zip",
-              "size": 5228
+              "folder": "Developer-tools",
+              "file": "Developer-tools-1.1.1.zip",
+              "size": 7689
+            },
+            {
+              "kind": "app",
+              "name": "Display and sound",
+              "version": "1.0.1",
+              "about": "Brightness of every screen, volume, sound output and microphone in one panel, with setups you can bring back in one click",
+              "folder": "Display-and-sound",
+              "file": "Display-and-sound-1.0.1.zip",
+              "size": 34080
+            },
+            {
+              "kind": "app",
+              "name": "Drop Ring",
+              "version": "1.2.2",
+              "about": "Hold Ctrl and drag a file anywhere: a ring opens at the mouse to convert it, edit it or send it to another tool",
+              "folder": "Drop-Ring",
+              "file": "Drop-Ring-1.2.2.zip",
+              "size": 1956160
             },
             {
               "kind": "app",
               "name": "File tools",
-              "version": "1.1.1",
-              "about": "Zip, PDF and text-file tools for files you drop",
-              "file": "File-tools-1.1.1.zip",
-              "size": 8772
+              "version": "1.3.1",
+              "about": "Zip, PDF and text-file tools, rename many files, see which app uses a file",
+              "folder": "File-tools",
+              "file": "File-tools-1.3.1.zip",
+              "size": 30672
             },
             {
               "kind": "app",
               "name": "Find in text",
-              "version": "1.0.0",
+              "version": "1.0.1",
               "about": "Find words in long text",
-              "file": "Find-in-text-1.0.0.zip",
-              "size": 6908
+              "folder": "Find-in-text",
+              "file": "Find-in-text-1.0.1.zip",
+              "size": 7037
             },
             {
               "kind": "app",
               "name": "Focus timer",
-              "version": "1.1.0",
+              "version": "1.2.1",
               "about": "Focus timer with short and long breaks, and strict focus: only your chosen apps and sites during focus rounds",
-              "file": "Focus-timer-1.1.0.zip",
-              "size": 30384
+              "folder": "Focus-timer",
+              "file": "Focus-timer-1.2.1.zip",
+              "size": 32525
             },
             {
               "kind": "app",
               "name": "Image tools",
-              "version": "1.2.1",
-              "about": "Resize, convert and crop pictures; edit with layers, text, shapes and Magic Eraser",
-              "file": "Image-tools-1.2.1.zip",
-              "size": 19448
+              "version": "1.5.0",
+              "about": "Resize, convert and crop pictures; make them bigger and clearer with AI; edit with layers, text, shapes and Magic Eraser",
+              "folder": "Image-tools",
+              "file": "Image-tools-1.5.0.zip",
+              "size": 90918
             },
             {
               "kind": "app",
               "name": "Keep Awake",
-              "version": "1.1.0",
+              "version": "1.2.1",
               "about": "Keep the PC awake for a while, until a time, or while an app runs",
-              "file": "Keep-Awake-1.1.0.zip",
-              "size": 12415
+              "folder": "Keep-Awake",
+              "file": "Keep-Awake-1.2.1.zip",
+              "size": 14071
             },
             {
               "kind": "app",
               "name": "Launcher",
-              "version": "1.0.1",
-              "about": "App Groups open apps, files, links and tools with one click; Tab Groups put up to 5 tools in one tab",
-              "file": "Launcher-1.0.1.zip",
-              "size": 22182
+              "version": "1.2.1",
+              "about": "App Groups open apps, files, links and tools with one click, picked from a scan of your PC; Tab Groups put up to 5 tools in one tab",
+              "folder": "Launcher",
+              "file": "Launcher-1.2.1.zip",
+              "size": 64285
             },
             {
               "kind": "browser",
               "name": "Ledge Companion for Chrome",
-              "version": "1.4.0",
+              "version": "1.5.0",
               "about": "Sends browser downloads and password suggestions to Ledge",
-              "file": "Ledge-Companion-for-Chrome-1.4.0.zip",
-              "size": 22517
+              "folder": "Ledge-Companion-for-Chrome",
+              "file": "Ledge-Companion-for-Chrome-1.5.0.zip",
+              "size": 23621
             },
             {
               "kind": "browser",
               "name": "Ledge Companion for Edge",
-              "version": "1.4.0",
+              "version": "1.5.0",
               "about": "Sends browser downloads and password suggestions to Ledge",
-              "file": "Ledge-Companion-for-Edge-1.4.0.zip",
-              "size": 22471
+              "folder": "Ledge-Companion-for-Edge",
+              "file": "Ledge-Companion-for-Edge-1.5.0.zip",
+              "size": 23575
             },
             {
               "kind": "app",
               "name": "Link tools",
-              "version": "1.1.0",
-              "about": "Open links in any browser, shorten them, make QR codes",
-              "file": "Link-tools-1.1.0.zip",
-              "size": 7759
+              "version": "1.4.1",
+              "about": "Open, shorten and save links, and make your own QR codes and small web pages",
+              "folder": "Link-tools",
+              "file": "Link-tools-1.4.1.zip",
+              "size": 1120869
+            },
+            {
+              "kind": "app",
+              "name": "Meetings",
+              "version": "1.2.1",
+              "about": "Upcoming meetings with Join buttons, and Teams call controls: mute, camera, hand, reactions, leave",
+              "folder": "Meetings",
+              "file": "Meetings-1.2.1.zip",
+              "size": 19071
             },
             {
               "kind": "app",
               "name": "My commands",
-              "version": "1.0.0",
+              "version": "1.1.1",
               "about": "Run your saved commands and scripts",
-              "file": "My-commands-1.0.0.zip",
-              "size": 5801
+              "folder": "My-commands",
+              "file": "My-commands-1.1.1.zip",
+              "size": 33948
             },
             {
               "kind": "app",
               "name": "Now playing",
-              "version": "1.0.0",
+              "version": "1.1.1",
               "about": "What's playing, with previous, play/pause and next",
-              "file": "Now-playing-1.0.0.zip",
-              "size": 5525
+              "folder": "Now-playing",
+              "file": "Now-playing-1.1.1.zip",
+              "size": 7390
+            },
+            {
+              "kind": "app",
+              "name": "Number tools",
+              "version": "1.2.1",
+              "about": "Calculator, units, ready-made calculators and your own formulas",
+              "folder": "Number-tools",
+              "file": "Number-tools-1.2.1.zip",
+              "size": 148370
             },
             {
               "kind": "app",
               "name": "Password Wallet",
-              "version": "1.2.1",
+              "version": "1.3.1",
               "about": "Passwords kept on this PC, encrypted with your master password (AES-256-GCM). Import from Chrome and Edge, search, copy, organise in folders. Locks itself when you're away; Windows Hello or your Windows password opens it between main passwords.",
-              "file": "Password-Wallet-1.2.1.zip",
-              "size": 56951
+              "folder": "Password-Wallet",
+              "file": "Password-Wallet-1.3.1.zip",
+              "size": 64022
             },
             {
               "kind": "app",
               "name": "Reminders",
-              "version": "1.1.0",
+              "version": "1.2.1",
               "about": "Quick reminders with a countdown on the bar, and full alarms",
-              "file": "Reminders-1.1.0.zip",
-              "size": 11465
+              "folder": "Reminders",
+              "file": "Reminders-1.2.1.zip",
+              "size": 31104
             },
             {
               "kind": "app",
               "name": "Screen recording",
-              "version": "1.3.1",
+              "version": "1.4.1",
               "about": "Record an area, a window or a screen, with sound, pause and resume",
-              "file": "Screen-recording-1.3.1.zip",
-              "size": 23900
+              "folder": "Screen-recording",
+              "file": "Screen-recording-1.4.1.zip",
+              "size": 26463
             },
             {
               "kind": "app",
               "name": "Screen ruler",
-              "version": "1.0.1",
+              "version": "1.1.1",
               "about": "A ruler on the screen in px, mm, cm or inches, with markers and calibration",
-              "file": "Screen-ruler-1.0.1.zip",
-              "size": 15126
+              "folder": "Screen-ruler",
+              "file": "Screen-ruler-1.1.1.zip",
+              "size": 16338
             },
             {
               "kind": "app",
               "name": "Screen text",
-              "version": "1.4.0",
+              "version": "1.5.1",
               "about": "Read text from the screen, or pick the text you want in pictures and on the live screen",
-              "file": "Screen-text-1.4.0.zip",
-              "size": 58190
+              "folder": "Screen-text",
+              "file": "Screen-text-1.5.1.zip",
+              "size": 59409
             },
             {
               "kind": "app",
               "name": "Screenshot",
-              "version": "1.2.0",
+              "version": "1.3.1",
               "about": "Area, window, screen, free-draw and multi-area screenshots, with a gallery",
-              "file": "Screenshot-1.2.0.zip",
-              "size": 10138
+              "folder": "Screenshot",
+              "file": "Screenshot-1.3.1.zip",
+              "size": 12065
             },
             {
               "kind": "app",
               "name": "Secure Notes",
-              "version": "1.2.0",
+              "version": "1.3.1",
               "about": "Notes with pictures that open without a password. Lock single notes or the whole tool: Windows Hello or your Windows password opens them, with the Password Wallet's main password (or a Notes password) every few days. Folders, pins, search.",
-              "file": "Secure-Notes-1.2.0.zip",
-              "size": 63401
+              "folder": "Secure-Notes",
+              "file": "Secure-Notes-1.3.1.zip",
+              "size": 64557
             },
             {
               "kind": "app",
               "name": "Selected text",
-              "version": "1.1.0",
+              "version": "1.2.1",
               "about": "Actions for text you select in any app",
-              "file": "Selected-text-1.1.0.zip",
-              "size": 9893
+              "folder": "Selected-text",
+              "file": "Selected-text-1.2.1.zip",
+              "size": 12218
             },
             {
               "kind": "app",
               "name": "System performance",
-              "version": "1.0.0",
+              "version": "1.1.1",
               "about": "CPU, memory and GPU use with one-minute graphs",
-              "file": "System-performance-1.0.0.zip",
-              "size": 5713
+              "folder": "System-performance",
+              "file": "System-performance-1.1.1.zip",
+              "size": 22054
             },
             {
               "kind": "app",
               "name": "Tasks",
-              "version": "1.1.2",
+              "version": "1.2.1",
               "about": "Projects, sections, tasks and subtasks with your own statuses and categories, start and end times, alarms, rich notes, links between tasks, a board view and calendar sync.",
-              "file": "Tasks-1.1.2.zip",
-              "size": 163430
-            },
-            {
-              "kind": "app",
-              "name": "Teams meeting",
-              "version": "1.0.2",
-              "about": "Teams meeting controls: mute, camera, hand, reactions, leave",
-              "file": "Teams-meeting-1.0.2.zip",
-              "size": 7577
+              "folder": "Tasks",
+              "file": "Tasks-1.2.1.zip",
+              "size": 185822
             },
             {
               "kind": "app",
               "name": "Text tools",
-              "version": "1.1.1",
+              "version": "1.2.1",
               "about": "Change case, clean up lines, count words, optional AI writing",
-              "file": "Text-tools-1.1.1.zip",
-              "size": 6025
-            },
-            {
-              "kind": "app",
-              "name": "Unit & currency converter",
-              "version": "1.0.0",
-              "about": "Units and 150+ currencies, from typed or copied text",
-              "file": "Unit-and-currency-converter-1.0.0.zip",
-              "size": 8123
-            },
-            {
-              "kind": "app",
-              "name": "Upcoming meetings",
-              "version": "1.1.1",
-              "about": "Upcoming meetings with Join buttons",
-              "file": "Upcoming-meetings-1.1.1.zip",
-              "size": 9208
+              "folder": "Text-tools",
+              "file": "Text-tools-1.2.1.zip",
+              "size": 7960
             },
             {
               "kind": "app",
               "name": "Video editor",
-              "version": "1.3.1",
+              "version": "1.5.0",
               "about": "Cut, crop and join videos; add text, blur, logos and zoom as layers; capture frames; export MP4, WebM, GIF, sound or a ZIP of pictures",
-              "file": "Video-editor-1.3.1.zip",
-              "size": 182877
+              "folder": "Video-editor",
+              "file": "Video-editor-1.5.0.zip",
+              "size": 185927
+            },
+            {
+              "kind": "app",
+              "name": "Work desks",
+              "version": "1.0.1",
+              "about": "Make desks such as Design or Office. While you are at one, only its own apps, websites and Ledge tools can be used",
+              "folder": "Work-desks",
+              "file": "Work-desks-1.0.1.zip",
+              "size": 58968
             }
           ]
         }

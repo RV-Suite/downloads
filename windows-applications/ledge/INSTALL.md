@@ -11,12 +11,20 @@ You need Windows 10 or 11 (64-bit). You don't need admin rights or .NET.
 
 ## Add an extension
 
-The installer already has 30 extensions. Counter, Tasks and Video editor are separate downloads, and Focus timer has a newer version there.
+The installer already has 29 extensions. Counter, Display and sound, Drop Ring, Tasks, Video editor and Work desks are separate downloads.
 
-1. Download the extension's zip from the [extensions folder](extensions) and extract it.
+1. Open the extension's folder in the [extensions folder](extensions), download its zip and extract it.
 2. Double-click the `.ledgeext` file inside. Ledge opens and asks you to confirm.
 
 If double-clicking doesn't work, open **Settings › Extensions › Install from file** in Ledge and choose the same file.
+
+## Update
+
+Open **Settings › Updates** in Ledge and click **Check for updates**. It covers Ledge and every extension. Coming from a version before 3.3.0, download the zip and install it over the old one. Your data is kept.
+
+## Files that some extensions need
+
+Video editor uses FFmpeg, and Enhance in Image tools uses RePixel. Ledge asks before it downloads them. To set them up by hand, open `files` in that extension's folder and follow the README there.
 
 ## Connect Chrome or Edge
 
