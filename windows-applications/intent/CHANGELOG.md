@@ -1,5 +1,52 @@
 # What changed in Intent
 
+## 0.7.2 — 30 Dec 2026, 6:00 PM IST
+Everything from 0.5.0 to 0.7.1, plus fixes.
+- Works in small windows on every page, including Networks and Add apps.
+- Networks: very quick clicks, or typing two times one after the other, no longer bring back an old value.
+- The fixes of 0.4.1 are included.
+
+## 0.7.0 — 29 Dec 2026, 2:20 AM IST
+New: **Networks** page (left menu, after Websites).
+- **Wi-Fi networks.** Every Wi-Fi network you join is listed (newest first, the connected one marked).
+  - **Trusted** changes nothing. **Untrusted** connects the VPN and makes Everything else use it.
+  - **Edit** a network: what Everything else uses there, Connect the VPN, and Spaces on / off / no change.
+  - Its choices apply once, when you join. After that your own changes stick until you join a network again.
+  - **New networks:** Trusted by default, so nothing changes after updating. Choose Untrusted to protect cafés and airports automatically.
+- **Schedules.** Days, from–to (24-hour; an end before the start runs overnight, e.g. 23:00–06:00), what Everything else uses, Spaces on/off, and Pause / Resume Intent.
+  - When a schedule ends, what it changed goes back — unless you changed that thing yourself meanwhile.
+  - Lower in the list wins when two overlap (move with the arrows). Survives restarts (`schedule-state.json`): a schedule that ended while the PC was off is put back at the next start.
+- **Backup connections.** For the VPN and each adapter: what its traffic uses when it goes down, in order (Windows' choice, the VPN, any adapter, or Block to stop the list).
+  - No backup = the kill switch blocks, as before. Backups are kept ready even when no rule uses them.
+  - When the route comes back, Intent waits 30 s (10 s–5 min) before moving back, so a flaky line doesn't flip back and forth.
+  - A notice says when a route goes down and which backup took over, and when it is back. The row shows "Down — using Wi-Fi now".
+- **New app alert.** The first time an app goes online, a small window (bottom right) asks where it should go: Everything else, VPN, each connected adapter, Block, Add to a Space, or Ask me later.
+  - Asks once per app (`known-apps.json`); apps with a rule or in a Space are never asked about. Until you answer, the app uses Everything else.
+  - Learns quietly for the first 2 minutes after updating, so it doesn't ask about every app at once.
+  - Choose **Ask for every new app**, **Only apps from Downloads and Desktop**, or **Off**.
+- **Fix:** two setting changes made at the same moment (e.g. two days unticked quickly, or Intent saving a Wi-Fi network while you change something) could undo each other. Settings now save one at a time, each on top of the latest.
+
+## 0.6.0 — 29 Dec 2026, 2:00 AM IST
+New: **Add apps** — pick from the apps installed on this PC.
+- **Apps page:** the "Add an app" card now has **Add apps** and **Browse…**. Add apps opens a window that lists every app installed on this PC:
+  - found in the Start menu (all users and you), Windows' installed apps (Uninstall and App Paths, 64- and 32-bit) and Microsoft Store apps;
+  - **Running now** first, then **Other installed apps**, A–Z; uninstallers, setup and updater programs are left out;
+  - search by name or location; tick several and add them all with one **Send through** route ("Add 3 apps"); apps that already have a rule show **Added**;
+  - **Refresh** scans again and says how many new apps it found ("212 apps · 1 new"); your ticks stay;
+  - **Not in the list? Browse for a program…** adds any .exe by its location (shown under "Picked by location").
+- **Spaces:** "Add apps…" opens the same window; ticked apps join the Space and use its route.
+- **Rules keep working when an app updates into a new folder:** a rule for `…\Discord\app-1.0.9200\Discord.exe` also matches `app-1.0.9201` (and Edge-style `Application\120.0.1\` folders). Only version folders may differ; the program name must be the same.
+
+## 0.5.0 — 27 Dec 2026, 7:45 PM IST
+New: **Everything else uses ___**, and every connection in the sidebar.
+- The "Everything else" card on Overview is now one dropdown: **Windows' choice**, **the VPN**, or any Wi-Fi/Ethernet adapter on the PC (connected or not). Your rules are the "except" part, listed right under it ("Except (3): Steam → Ethernet · …").
+  - Windows' choice = old "Only my choices use the VPN". VPN = old "Everything uses the VPN, except…". Wi-Fi / Ethernet / Ethernet 2 are new.
+  - Choosing an adapter makes it Windows' first choice (interface metric), so every app, game, call and page without a rule uses it — TCP and UDP. While a VPN is connected, the VPN then carries only your VPN rules.
+  - Undone on Pause, on choosing something else, and when Intent exits; remembered in `preferred-adapter.json` so even a crash is undone on the next start.
+  - If the chosen adapter is unplugged, things without a rule use Windows' choice until it is back, and the card shows a warning. With the VPN chosen, the existing "When the VPN is off" setting still decides (reconnect, block or normal).
+- **Sidebar: Connections** lists the VPN and every Wi-Fi/Ethernet adapter with a green (connected) or grey (not connected) dot and its address; **Default** marks what Everything else uses. Refreshes every 5 seconds and on every change.
+- Browser page: a profile's "Follow Intent default" is now "Follow Everything else".
+
 ## 0.4.1 — 29 Dec 2026, 10:30 AM IST
 Fixes.
 - Apps with a route had no internet when Windows Firewall blocked Intent. Fixed.

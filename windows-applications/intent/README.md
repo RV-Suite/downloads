@@ -11,9 +11,9 @@ Choose how each app connects on Windows. Send some programs, Chrome profiles, ta
 ## Download
 
 <!-- downloads:start -->
-### [⬇ Download Intent 0.4.1](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/Intent-0.4.1.zip)
+### [⬇ Download Intent 0.7.2](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/Intent-0.7.2.zip)
 
-Latest version · 30 Dec 2026 · 55.9 MB · zip file
+Latest version · 30 Dec 2026 · 56.0 MB · zip file
 
 1. Download the zip and extract it: right-click it, then **Extract All**.
 2. Open **HOW TO INSTALL.txt** and follow the steps.
@@ -22,7 +22,7 @@ Latest version · 30 Dec 2026 · 55.9 MB · zip file
 
 SHA-256:
 
-- `Intent-0.4.1.zip`: `f1d7464a3a27da0f2d7c73ec596e654609688039cd3d434c2a6de434b9588d44`
+- `Intent-0.7.2.zip`: `e84f3f4820ee6f8949248e4adb5ccf9eb6ce4e0beb28e70e7b89ea262a074fbf`
 
 </details>
 
@@ -39,9 +39,10 @@ SHA-256:
 |---|---|
 | Overview | See everything at a glance, and pause or resume Intent |
 | Spaces | Group apps, profiles and sites under one route with one switch |
-| Apps | Give any program its own route |
+| Apps | Give any program its own route. Pick from a list of your installed apps |
 | Browser | Route a Chrome profile, a tab group or a single site |
 | Websites | Set rules by domain |
+| Networks | Rules per Wi-Fi network, schedules, backup connections, and a question when a new app goes online |
 | Speed | Compare your normal connection, Wi-Fi, Ethernet and VPN side by side |
 | Activity | See routed and blocked connections |
 

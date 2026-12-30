@@ -408,10 +408,10 @@
       "order": 2,
       "channels": {
         "stable": {
-          "version": "0.4.1",
-          "file": "Intent-0.4.1.zip",
-          "size": 58626571,
-          "sha256": "f1d7464a3a27da0f2d7c73ec596e654609688039cd3d434c2a6de434b9588d44",
+          "version": "0.7.2",
+          "file": "Intent-0.7.2.zip",
+          "size": 58669599,
+          "sha256": "e84f3f4820ee6f8949248e4adb5ccf9eb6ce4e0beb28e70e7b89ea262a074fbf",
           "date": "30 Dec 2026",
           "extensions": [
             {
