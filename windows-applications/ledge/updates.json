@@ -4,8 +4,8 @@
     "version": "3.3.0",
     "channel": "preview",
     "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/Ledge-3.3.0.zip",
-    "sha256": "1a1ab68c440711b0687595cb031952b5525b1975c719f645b3f3989ece4946bc",
-    "size": 54881015,
+    "sha256": "943a8bffd136d477a978b27c730bcf6bb64d9f9af59c66f658c1a316299c82de",
+    "size": 54881028,
     "page": "https://github.com/RV-Suite/downloads/tree/main/windows-applications/ledge"
   },
   "extensions": [
@@ -17,7 +17,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Browser-companion/ledge.downloads-1.5.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Browser-companion/ledge.downloads-1.5.1.ledgeext",
       "sha256": "f6123e41bd16c6d3c366cd3670978aaffe035efa0dcb662db1d7ad286a4050c3",
       "size": 68275,
       "permissions": [
@@ -27,7 +27,7 @@
         "clipboard",
         "programs"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -38,11 +38,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Browser-zoom/ledge.browserzoom-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Browser-zoom/ledge.browserzoom-1.1.1.ledgeext",
       "sha256": "82e94968f0ecc799d3f6d09a94322605e904b11a0e9061436f87c792234a06f5",
       "size": 4709,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -53,11 +53,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Clipboard-history/ledge.clipboard-1.3.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Clipboard-history/ledge.clipboard-1.3.1.ledgeext",
       "sha256": "f0d5034a3fca120b59094bbd6c802a73e01a164fc7e202dfb2bd65421ca8e82e",
       "size": 49684,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -68,11 +68,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Clock-and-calendar/ledge.calendar-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Clock-and-calendar/ledge.calendar-1.1.1.ledgeext",
       "sha256": "498f881d6fb4725aa010fed37e3a3081ba9653568e16163b44052d5aeddab971",
       "size": 7871,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -83,11 +83,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Color-picker/ledge.colorpicker-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Color-picker/ledge.colorpicker-1.2.1.ledgeext",
       "sha256": "d4bce2c7d0538fb97bb1fc49373ada65f833d8a050c227b06a10288019336a4e",
       "size": 32838,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -98,11 +98,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Copy-Deck/ledge.copydeck-1.4.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Copy-Deck/ledge.copydeck-1.4.1.ledgeext",
       "sha256": "b7b1591d4a961a2a944466c42c6236c5d851cd6bef07e7437a5545e801642733",
       "size": 62633,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Grid: a narrow side window shows two boxes in each row instead of one big box. The list, the selection bar and the list/grid switch also fit the narrowest side window.\n- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer.",
       "files": []
     },
     {
@@ -113,13 +113,13 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Counter/ledge.counter-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Counter/ledge.counter-1.2.1.ledgeext",
       "sha256": "64b2b2ba925240eaa6cf55f8aea552fe4de6dae009da07a32c0de8ba159c8dac",
       "size": 44765,
       "permissions": [
         "files"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -130,11 +130,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Currency-converter/ledge.currency-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Currency-converter/ledge.currency-1.2.1.ledgeext",
       "sha256": "240e0078f470d3e006cb3bea882128fdc9a40e8d45e903756efa69f5afb3db97",
       "size": 16927,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -145,11 +145,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Developer-tools/ledge.devtools-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Developer-tools/ledge.devtools-1.1.1.ledgeext",
       "sha256": "33266139a98c4b08b61d53af2b959233ae20b9b186d4c38a6e380379878dfd36",
       "size": 7129,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -160,13 +160,13 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Display-and-sound/ledge.displaysound-1.0.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Display-and-sound/ledge.displaysound-1.0.1.ledgeext",
       "sha256": "c17869045582b4e72054baa1b8c87e0ae9eb5e2a8044656e132a2e4b46777a9c",
       "size": 33486,
       "permissions": [
         "windows"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -177,7 +177,7 @@
       "sdk": "1.2",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Drop-Ring/ledge.dropring-1.2.2.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Drop-Ring/ledge.dropring-1.2.2.ledgeext",
       "sha256": "746e92058c363d5cfaa6931d0f48c436e95f091f368c5c387804313a2d0c124e",
       "size": 1981460,
       "permissions": [
@@ -186,7 +186,7 @@
         "network",
         "programs"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -197,11 +197,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/File-tools/ledge.files-1.3.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/File-tools/ledge.files-1.3.1.ledgeext",
       "sha256": "4cf2b5daf858dc3c25b2736fa21d147669262c1026784fd1db2ac6aa46efab4b",
       "size": 30141,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -212,11 +212,11 @@
       "sdk": "1.0",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Find-in-text/ledge.finder-1.0.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Find-in-text/ledge.finder-1.0.1.ledgeext",
       "sha256": "de4d585283349bcd5ccf22eabcef32bba5f9d5317e8fac51a8af1449f3397583",
       "size": 6479,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -227,11 +227,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Focus-timer/ledge.focustimer-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Focus-timer/ledge.focustimer-1.2.1.ledgeext",
       "sha256": "9de02cb24e38f807331c2d4ddc36f07c3166616183ae4a807f1bbcd7093b2f41",
       "size": 31980,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -242,7 +242,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Image-tools/ledge.imagetools-1.5.0.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Image-tools/ledge.imagetools-1.5.0.ledgeext",
       "sha256": "23eb4a2ac5dc7cf5791b38af0abb66e79123fce8b521070e8c300759032b5025",
       "size": 90393,
       "permissions": [
@@ -251,13 +251,13 @@
         "programs",
         "clipboard"
       ],
-      "changelog": "",
+      "changelog": "- Ledge 3.3.0 and newer can download the AI engine as a supporting file from Ledge's own download folder (Image-tools/files/engine), with the original RePixel release as a backup.\n- **Enhance**, a new tab in the image editor: makes pictures bigger (up to 16×, or an exact width or height) and clearer with AI, on this PC. Nothing is uploaded.\n- Six models for photos, small web pictures, drawings, text and new fine detail, plus JPEG block repair, noise, sharpening, face restoring, dust and scratch removal, and coloring black and white photos.\n- Ten ready presets, and your own.\n- Before and after: a line to drag, side by side, or one at a time, with zoom.\n- The result can be saved next to the original, edited further, copied, sent to another tool or dragged out. The original is never changed.\n- Enhance tab in the Image tools panel for many pictures at once.\n- A guide for each download (the AI engine and every model): what it does, size, maker, license, link, one button, or files you downloaded in a browser.\n- \"Enhance with AI\" in every Send to menu, and in the circle menu.\n- Settings › Extensions › Image tools: switch Enhance off, models, models folder, graphics card, PNG or JPEG, photo information, place and date.\n- Works with Ledge 3.2.0 and newer. Ledge 3.3.0 can offer later versions by itself.",
       "files": [
         {
           "id": "repixel-engine",
           "name": "RePixel AI engine 0.7.0",
           "about": "The program that makes pictures bigger and clearer (Enhance). Open source by juansebsol, MIT or Apache-2.0.",
-          "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Image-tools/files/engine/RePixel-0.7.0-windows-x64-portable.zip",
+          "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Image-tools/files/engine/RePixel-0.7.0-windows-x64-portable.zip",
           "mirror": "https://github.com/juansebsol/re-pixel/releases/download/v0.7.0/RePixel-0.7.0-windows-x64-portable.zip",
           "sha256": "3e644fb206a634fadc1bc29493460aad908ab3e1fa2fc4a207819666eed7fb6e",
           "size": 74307256,
@@ -277,11 +277,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Keep-Awake/ledge.keepawake-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Keep-Awake/ledge.keepawake-1.2.1.ledgeext",
       "sha256": "08ac13c2d1a2aa7ecf087eb43a34ecf9be7a55f0296ff7e614a13e80ac5238fc",
       "size": 13512,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -292,11 +292,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Launcher/ledge.launcher-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Launcher/ledge.launcher-1.2.1.ledgeext",
       "sha256": "f7ce20c787e23329c6e6f50265d71228eadfa55911725631d910737ea1655339",
       "size": 63763,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -307,7 +307,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Link-tools/ledge.links-1.4.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Link-tools/ledge.links-1.4.1.ledgeext",
       "sha256": "ca0842c82d92d3ba8aca839d1e46c8c1e9846206573a0118d795b7c274cb60d5",
       "size": 1126024,
       "permissions": [
@@ -316,7 +316,7 @@
         "secrets",
         "clipboard"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -327,11 +327,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Meetings/ledge.meetings-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Meetings/ledge.meetings-1.2.1.ledgeext",
       "sha256": "ca427162ce6197cdb322f67b5fe80b7da4395454763ccab96d175a1dcfe8accf",
       "size": 18492,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -342,11 +342,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/My-commands/ledge.commands-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/My-commands/ledge.commands-1.1.1.ledgeext",
       "sha256": "0f1da3a883e40e6e53d13bf630ca678d9597929c8c83652cd3a0924e3c369171",
       "size": 33378,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -357,11 +357,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Now-playing/ledge.media-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Now-playing/ledge.media-1.1.1.ledgeext",
       "sha256": "e2808b50867cd84b4cdbea92d813233d48d2a7cd9801815f0e30e9527aef1279",
       "size": 6838,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -372,7 +372,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Number-tools/ledge.units-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Number-tools/ledge.units-1.2.1.ledgeext",
       "sha256": "ca313fbf1646ac808f63857fb4f8816ff1093e5affb21628416d77f62c59df72",
       "size": 148114,
       "permissions": [
@@ -380,7 +380,7 @@
         "files",
         "clipboard"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -391,7 +391,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Password-Wallet/ledge.wallet-1.3.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Password-Wallet/ledge.wallet-1.3.1.ledgeext",
       "sha256": "2d76961e4bdf81167000a33cc8c389ed1f2570c0f8c646fbc42f7fe41b406c3b",
       "size": 63438,
       "permissions": [
@@ -399,7 +399,7 @@
         "clipboard",
         "files"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -410,11 +410,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Reminders/ledge.reminders-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Reminders/ledge.reminders-1.2.1.ledgeext",
       "sha256": "3394a920a6a3e8b0bebebae02262eaae364106bf8b04d64343a29381f0cb3aca",
       "size": 30556,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -425,11 +425,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Screen-recording/ledge.recording-1.4.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Screen-recording/ledge.recording-1.4.1.ledgeext",
       "sha256": "ecdecf9dac35f4b74151c973b563782689fa66d1ce5d0034e34fcc1b3fb98d77",
       "size": 25886,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -440,11 +440,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Screen-ruler/ledge.ruler-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Screen-ruler/ledge.ruler-1.1.1.ledgeext",
       "sha256": "6a0f4c3987cd197e012f90301b4c5f060010e08a0eb86bce7fe5f2fd5516759e",
       "size": 15790,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -455,11 +455,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Screen-text/ledge.screentext-1.5.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Screen-text/ledge.screentext-1.5.1.ledgeext",
       "sha256": "78e0e739ae4868d1991601576c9e33a6458b11ab6312e576c8a62ba3dfdf3edf",
       "size": 58780,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -470,11 +470,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Screenshot/ledge.screenshot-1.3.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Screenshot/ledge.screenshot-1.3.1.ledgeext",
       "sha256": "c41855ecc2d4897c8946c62dedb8fa9cec679db548f8936b15dde16310fe5e13",
       "size": 11503,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -485,7 +485,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Secure-Notes/ledge.notes-1.3.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Secure-Notes/ledge.notes-1.3.1.ledgeext",
       "sha256": "a3aca23e06508533837678e49c51405ccd5abc1cb261a190a3e506b419b4e8bc",
       "size": 64006,
       "permissions": [
@@ -493,7 +493,7 @@
         "files",
         "clipboard"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -504,11 +504,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Selected-text/ledge.selectedtext-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Selected-text/ledge.selectedtext-1.2.1.ledgeext",
       "sha256": "cdef04c71387c984b0c497434b8fdb5ccf9159306cf3d0579682c926c3af7f9a",
       "size": 11648,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -519,11 +519,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/System-performance/ledge.performance-1.1.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/System-performance/ledge.performance-1.1.1.ledgeext",
       "sha256": "bc9c90e2be73b82babc95ebb3df33baa18fab7d5f80f7c1210cb726637b89c8d",
       "size": 21460,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -534,7 +534,7 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Tasks/ledge.tasks-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Tasks/ledge.tasks-1.2.1.ledgeext",
       "sha256": "dfe3f623e6379e75f150a871655099bbef22b89b6e6246802d984a963bbee3bb",
       "size": 185941,
       "permissions": [
@@ -543,7 +543,7 @@
         "clipboard",
         "secrets"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -554,11 +554,11 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Text-tools/ledge.texttools-1.2.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Ledge-extensions/Text-tools/ledge.texttools-1.2.1.ledgeext",
       "sha256": "a01ab57736fcad11fb8469e70513c003883f1c85c133884361d42f97ed1452d1",
       "size": 7399,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     },
     {
@@ -569,17 +569,17 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Video-editor/ledge.video-1.5.0.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Video-editor/ledge.video-1.5.0.ledgeext",
       "sha256": "2590f07a887c6d5054f214bd50bc348ba1a9f028e5d4c2ec07fdd4b238a5cd75",
       "size": 185903,
       "permissions": [],
-      "changelog": "",
+      "changelog": "- FFmpeg now downloads from Ledge's own GitHub (RV-Suite/downloads › tools/ffmpeg) first, with its licence and source, and from BtbN when that copy isn't there. Same checksum check.\n- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer.",
       "files": [
         {
           "id": "ffmpeg",
           "name": "FFmpeg 8.1 (Windows, 64-bit)",
           "about": "Reads, cuts and exports videos",
-          "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Video-editor/files/ffmpeg/ffmpeg-n8.1-latest-win64-gpl-shared-8.1.zip",
+          "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Video-editor/files/ffmpeg/ffmpeg-n8.1-latest-win64-gpl-shared-8.1.zip",
           "mirror": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-win64-gpl-shared-8.1.zip",
           "sha256": "d4c064778505dac957e736b5a167c7e4edf3bb5bd5f7295d3c3e2894ff2f39c6",
           "size": 92835008,
@@ -600,13 +600,13 @@
       "sdk": "1.3",
       "minLedge": "3.2.0",
       "channel": "stable",
-      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Work-desks/ledge.workdesks-1.0.1.ledgeext",
+      "url": "https://raw.githubusercontent.com/RV-Suite/downloads/main/windows-applications/ledge/extensions/Third-party-extensions/Work-desks/ledge.workdesks-1.0.1.ledgeext",
       "sha256": "e521bd7d21ded0dc8c8ca8265cffc8107448e7bc02e298ad5d59cc8a97a3a430",
       "size": 58412,
       "permissions": [
         "files"
       ],
-      "changelog": "",
+      "changelog": "- Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).\n- Works with Ledge 3.2.0 and newer (unchanged otherwise).",
       "files": []
     }
   ]

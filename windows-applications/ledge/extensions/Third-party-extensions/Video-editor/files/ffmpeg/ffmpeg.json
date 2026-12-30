@@ -1,0 +1,11 @@
+{
+  "version": "8.1",
+  "build": "ffmpeg n8.1.4-54-gc9f829d653-20261229, BtbN win64-gpl-shared",
+  "file": "ffmpeg-n8.1-latest-win64-gpl-shared-8.1.zip",
+  "url": "",
+  "sha256": "d4c064778505dac957e736b5a167c7e4edf3bb5bd5f7295d3c3e2894ff2f39c6",
+  "size": 92835008,
+  "licence": "GPL-3.0-or-later",
+  "source": "ffmpeg-source-n8.1.4-54-gc9f829d653.tar.gz (sha256 51c97b73f2b5b9d74d1b8ce06e2e6c9dca3bbab0300a58261a2dc698465edcf3) and build-scripts-BtbN-FFmpeg-Builds.tar.gz",
+  "mirror": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-win64-gpl-shared-8.1.zip"
+}

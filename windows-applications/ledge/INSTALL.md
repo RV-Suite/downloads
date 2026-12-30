@@ -13,7 +13,7 @@ You need Windows 10 or 11 (64-bit). You don't need admin rights or .NET.
 
 The installer already has 29 extensions. Counter, Display and sound, Drop Ring, Tasks, Video editor and Work desks are separate downloads.
 
-1. Open the extension's folder in the [extensions folder](extensions), download its zip and extract it.
+1. Open the extension's folder in [Third-party extensions](extensions/Third-party-extensions), download its zip and extract it.
 2. Double-click the `.ledgeext` file inside. Ledge opens and asks you to confirm.
 
 If double-clicking doesn't work, open **Settings › Extensions › Install from file** in Ledge and choose the same file.

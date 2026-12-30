@@ -20,7 +20,7 @@ Latest version (preview, still being tested) · 30 Dec 2026 · 52.3 MB · zip fi
 
 SHA-256:
 
-- `Ledge-3.3.0.zip`: `1a1ab68c440711b0687595cb031952b5525b1975c719f645b3f3989ece4946bc`
+- `Ledge-3.3.0.zip`: `943a8bffd136d477a978b27c730bcf6bb64d9f9af59c66f658c1a316299c82de`
 
 </details>
 
@@ -31,7 +31,7 @@ SHA-256:
 **[⬇ All Ledge extensions](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/All-Ledge-Extensions-3.3.0.zip)** (4.4 MB) puts all of them in one zip.
 <!-- downloads:end -->
 
-The zip has one installer with 29 extensions included. Counter, Display and sound, Drop Ring, Tasks, Video editor and Work desks are separate downloads in the [extensions folder](extensions), where every extension has its own folder. To update later, open **Settings › Updates** in Ledge. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
+The zip has one installer with 29 extensions included. Counter, Display and sound, Drop Ring, Tasks, Video editor and Work desks are separate downloads, in the [third-party extensions folder](extensions/Third-party-extensions). To update later, open **Settings › Updates** in Ledge. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
 
 ## What you get
 
