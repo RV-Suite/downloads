@@ -10,4 +10,4 @@ Add these to Chrome, Edge or Brave.
 
 | Extension | What it does | Download latest |
 |---|---|---|
-| **Intent for Chrome** | Lets Intent route Chrome profiles, tab groups and websites | [**⬇ 0.3.1**](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/extensions/Intent-for-Chrome-0.3.1.zip) (22 KB) |
+| [**Intent for Chrome**](Intent-for-Chrome) | Lets Intent route Chrome profiles, tab groups and websites | [**⬇ 0.4.1**](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/extensions/Intent-for-Chrome/Intent-for-Chrome-0.4.1.zip) (22 KB) |

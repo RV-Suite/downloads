@@ -408,19 +408,21 @@
       "order": 2,
       "channels": {
         "stable": {
-          "version": "0.4.0",
-          "file": "Intent-0.4.0.zip",
-          "size": 58607195,
-          "sha256": "ff56ba4945bcf76de4f9bd6d2b8cc2435f3077f339c31c5d6b46f475e4667678",
-          "date": "27 Dec 2026",
+          "version": "0.4.1",
+          "file": "Intent-0.4.1.zip",
+          "size": 58626571,
+          "sha256": "f1d7464a3a27da0f2d7c73ec596e654609688039cd3d434c2a6de434b9588d44",
+          "date": "30 Dec 2026",
           "extensions": [
             {
               "kind": "browser",
               "name": "Intent for Chrome",
-              "version": "0.3.1",
+              "version": "0.4.1",
               "about": "Lets Intent route Chrome profiles, tab groups and websites",
-              "file": "Intent-for-Chrome-0.3.1.zip",
-              "size": 22206
+              "group": "",
+              "folder": "Intent-for-Chrome",
+              "file": "Intent-for-Chrome-0.4.1.zip",
+              "size": 22283
             }
           ]
         }

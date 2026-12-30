@@ -1,5 +1,16 @@
 # What changed in Intent
 
+## 0.4.1 — 29 Dec 2026, 10:30 AM IST
+Fixes.
+- Apps with a route had no internet when Windows Firewall blocked Intent. Fixed.
+- Changing a setting could resume a paused Intent. Fixed.
+- Changing the theme now recolours the whole window.
+- Forgetting a Chrome profile now also removes its pairing and rules.
+- Opening Intent again brings the running window back.
+- The window can be much smaller, and every page rearranges to fit.
+- Pairing locks for 30 seconds after five wrong codes.
+- Better for screen readers and keyboard use.
+
 ## 0.4.0 — 20 Dec 2026, 6:00 PM IST
 New feature: **Speed**.
 - **Speed page** (left menu):
