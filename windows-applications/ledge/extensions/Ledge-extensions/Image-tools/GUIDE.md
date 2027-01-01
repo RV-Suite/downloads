@@ -1,8 +1,8 @@
-# Image tools: how to use it
+# Image Studio: how to use it
 
-1. Drop pictures on Image tools or open a screenshot.
+1. Drop pictures on Image Studio or open a screenshot.
 2. Resize, convert, crop, or open the editor for layers, text, shapes and Magic Eraser.
-3. From another tool: right-click one or more pictures › **Add to Image tools** puts them in the list.
+3. From another tool: right-click one or more pictures › **Add to Image Studio** puts them in the list.
 
 ## Enhance with AI (1.5.0)
 
@@ -11,10 +11,12 @@
 **Use it**
 1. Choose a preset, or a model and a size. The line above the button shows the size you will get.
 2. Open Clean up, Faces or Old photos for more.
-3. Press **Enhance this picture**. Stop is there while it works.
+3. Press **Enhance this picture**. A ring on the picture shows the percentage and the time left, with Stop. **Drag out** on the before and after view takes the enhanced picture into any app.
 4. Drag the line to compare. Then **Save** (next to the original, ending in _enhanced), **Save and keep editing**, copy, send or discard.
 
-**Many pictures:** add them to Image tools, open its Enhance tab, press Enhance all.
+**No good graphics card?** Leave **Run on** at Automatic, or choose Processor only. General and Art run on the processor of every PC. Photo, Web photo, Text, JPEG repair and Faces need a graphics card; Fine detail and Old photos need one with 4 GB of its own memory. A big photo on an old processor can take several minutes; the line above the button says about how long.
+
+**Many pictures:** add them to Image Studio, open its Enhance tab, press Enhance all.
 
 **If a download is blocked:** open "I downloaded it myself" in the guide, use the links there in your browser, then choose the files. Ledge checks them.
 
@@ -34,7 +36,7 @@
 
 ## Ready sizes and watermarks (1.4.0)
 
-**Ready sizes:** open Resize, choose Ready size, pick one and press Resize all. Fill and cut covers the whole size, Fit inside keeps the whole picture, Fit with bars fills the rest with a color. Add your own sizes in Settings › Extensions › Image tools, for example "Shop banner 1200 x 400".
+**Ready sizes:** open Resize, choose Ready size, pick one and press Resize all. Fill and cut covers the whole size, Fit inside keeps the whole picture, Fit with bars fills the rest with a color. Add your own sizes in Settings › Extensions › Image Studio, for example "Shop banner 1200 x 400".
 
 **Watermark:** open the Watermark tab, type the words or choose a logo (a PNG with a see-through background looks best), pick the place, size and strength, then press Add to all. The originals stay as they are; the results end in _watermark.
 

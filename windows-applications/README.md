@@ -7,7 +7,7 @@ Programs you install on your PC. They open in their own window, like any other W
 <!-- downloads:start -->
 | App | What it does | Works on | Download latest |
 |---|---|---|---|
-| [**Ledge**](ledge) | A bar for your screen edge: clipboard history, launcher, screenshots, notes, passwords and more | Windows 10, 11 | [**⬇ 3.3.0**](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-3.3.0.zip) (52.3 MB, preview) |
+| [**Ledge**](ledge) | A bar for your screen edge: clipboard history, launcher, screenshots, notes, passwords and more | Windows 10, 11 | [**⬇ 3.10.0**](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-3.10.0.zip) (51.0 MB, preview) |
 | [**Intent**](intent) | Choose which apps, Chrome profiles and websites use your VPN, Wi-Fi or Ethernet | Windows 10, 11 | [**⬇ 0.8.1**](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/Intent-0.8.1.zip) (56.0 MB) |
 <!-- downloads:end -->
 

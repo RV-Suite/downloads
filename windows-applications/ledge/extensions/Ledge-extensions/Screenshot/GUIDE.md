@@ -2,7 +2,7 @@
 
 1. Open Screenshot and pick a mode: area, window, screen, free draw or several areas.
 2. Select; the picture is copied and saved, and shown in the gallery.
-3. Edit it in Image tools if that extension is installed.
+3. Edit it in Image Studio if that extension is installed.
 
 ## Marks after a screenshot (1.3.0)
 

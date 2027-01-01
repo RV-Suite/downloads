@@ -1,5 +1,36 @@
 # What changed in Ledge
 
+## 3.10.0 - 2027-01-01 (still being tested, not tried on Windows yet)
+
+- The installer is now the **Basic** one, with 12 extensions. Extensions you already have stay and keep getting updates. The others can be added in **Settings › Updates**.
+- **New names**: extensions have shorter names that say what they do, such as Clipboard, Paste Queue (was Copy Deck), App Groups (was Launcher), Calculator (was Number tools), Text Capture (was Screen text), Image Studio (was Image tools) and Passwords (was Password Wallet). Search still finds the old names. Settings, data and shortcuts stay.
+- **Fewer, bigger extensions**: Text Kit (was Text tools) now holds Find in text, Selected text and Developer tools. Colour & Measure (was Color picker) holds the Screen ruler. Browser Helper (was Browser companion) holds Browser zoom. Calculator holds the Currency converter. Update Ledge first, then the extensions.
+- **One look**: rounder corners, tools keep their colours everywhere, and clearer words in settings and messages.
+- **Clean the copy history**: choose what goes, everything, old copies or only recent ones. Deleted copies wait in a bin, and you can bring them back.
+- **Hide the bar** to a small knob at the edge. Click it or point at it to open the bar. Tools can be dragged between spaces.
+- **Side window**: the open tab shows its name, and settings fit in a narrow window.
+- **Widgets always on top**: a see-through card over every window. Clicks go to the app behind it; hold Ctrl and right-click the card to use it.
+- **Viewer**, a new extension, opens almost any file, with a design editor inside.
+- **Image Studio**: several pictures as tabs in one window. Drop pictures from a folder, another tab or the browser onto the picture (new layer) or onto **+** (new tab). Enhance shows its progress and lets you choose the processor or a graphics card.
+- **Circle menu**: drag choices to another place or out of the circle, and add your own choices. One click brings back the usual order.
+- **Paste Queue**: pasted cards wait at the bottom with a timer, **Keep** and **Remove now**. Selected cards move together. The deck can be on the bar and in the history, with previews.
+- **App Groups and Focus Desks** (was Work desks): desktop shortcuts for app groups and desks, and tidier cards.
+- Every history category can be reached with arrows and the mouse wheel.
+- Fixes: **Start with Windows** stays on when you tick it in the installer. Selected text is read only while that tool is on. Long reminders are no longer cut off. Replaced extensions no longer show next to the new ones. "Send to" works right after an extension update.
+
+## 3.4.0 - 2026-12-30 (still being tested, not tried on Windows yet)
+
+- **Smooth motion** everywhere: pop-ups, tabs, switches, lists, progress bars, scrolling and the maximum view glide instead of jumping. Every extension gets it without an update. Turn it off in **Settings › Appearance › Animations**.
+- Fix: the file window opens again from every extension, for example **Add picture** in Secure Notes.
+- **Counter 1.2.2** and **Drop Ring 1.2.3** move more smoothly.
+
+## 3.3.1 - 2026-12-30 (still being tested, not tried on Windows yet)
+
+- **Settings › Updates** shows extensions in three groups (Ledge's own, third-party and contributed), with the ones that need an update on top, and says whether Ledge itself is up to date.
+- Installing Ledge from a file warns you when that file is older than what you have, or the same version.
+- Fix: **Settings › Widgets › Add** shows the list of tools again.
+- **Video editor 1.5.1** and **Image tools 1.5.1**: new download addresses for FFmpeg and the AI engine.
+
 ## 3.3.0 - 2026-12-30 (still being tested, not tried on Windows yet)
 
 - **Settings › Updates**: check for updates for Ledge and every extension, and choose if they install by themselves.

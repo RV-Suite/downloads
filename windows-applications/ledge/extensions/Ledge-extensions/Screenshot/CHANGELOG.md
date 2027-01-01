@@ -1,5 +1,11 @@
 # Screenshot changelog
 
+## 1.3.3 (2027-01-01)
+- Clearer description, a fuller one on its About tab, and search words so it is easier to find.
+
+## 1.3.2 (2027-01-01)
+- Delay row says what it does; section labels in sentence case.
+
 ## 1.3.1
 
 - Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).

@@ -2,9 +2,9 @@
 
 # Screenshot
 
-Area, window, screen, free-draw and multi-area screenshots, with a gallery
+Area, window, screen, free-draw and several-area screenshots, long pages, and a gallery.
 
-### [⬇ Download Screenshot 1.3.1](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Ledge-extensions/Screenshot/Screenshot-1.3.1.zip)
+### [⬇ Download Screenshot 1.3.3](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Ledge-extensions/Screenshot/Screenshot-1.3.3.zip)
 
 12 KB · zip file. Extract it, then follow **HOW TO INSTALL.txt**.
 

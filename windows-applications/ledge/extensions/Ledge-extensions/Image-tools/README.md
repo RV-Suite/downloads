@@ -1,18 +1,18 @@
-[RV Suite](../../../../../README.md) › [Windows applications](../../../../README.md) › [Ledge](../../../README.md) › [Extensions](../../README.md) › [Ledge extensions](../README.md) › Image tools
+[RV Suite](../../../../../README.md) › [Windows applications](../../../../README.md) › [Ledge](../../../README.md) › [Extensions](../../README.md) › [Ledge extensions](../README.md) › Image Studio
 
-# Image tools
+# Image Studio
 
-Resize, convert and crop pictures; make them bigger and clearer with AI; edit with layers, text, shapes and Magic Eraser
+Resize, convert and crop pictures, make them bigger and clearer with AI, and edit with layers.
 
-### [⬇ Download Image tools 1.5.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Ledge-extensions/Image-tools/Image-tools-1.5.0.zip)
+### [⬇ Download Image Studio 1.6.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Ledge-extensions/Image-tools/Image-Studio-1.6.0.zip)
 
-89 KB · zip file. Extract it, then follow **HOW TO INSTALL.txt**.
+98 KB · zip file. Extract it, then follow **HOW TO INSTALL.txt**.
 
 [How to use it](GUIDE.md) · [What changed](CHANGELOG.md)
 
 ## Files it needs
 
-Image tools uses these. Ledge offers to download what it needs, so you only need them to set it up by hand. Each folder explains what is inside.
+Image Studio uses these. Ledge offers to download what it needs, so you only need them to set it up by hand. Each folder explains what is inside.
 
 | File | Size |
 |---|---|

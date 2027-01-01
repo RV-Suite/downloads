@@ -1,6 +1,6 @@
-# Video editor: how to use it
+# Video Editor: how to use it
 
-1. Install `ledge.video.ledgeext` (Settings › Extensions › Install from file), then turn on **Video editor** (All tools › right-click › Turn on).
+1. Install `ledge.video.ledgeext` (Settings › Extensions › Install from file), then turn on **Video Editor** (All tools › right-click › Turn on).
 2. Click the tool on the bar › **Open a video…**, or drop a video on its button. The first time, press **Download FFmpeg** (once, about 90 MB).
 3. **Cut**: click the ruler to move the playhead and press **S** (or Split). Select a part and press **Delete**. The rest closes up. Drag a part to move it, or drag its edges to shorten it.
 4. **Canvas**: press Canvas (or click empty space in the preview) to choose the shape of the finished video, e.g. 9:16 for Reels and Shorts, and its size. Pick what fills empty space: black, a colour or a blurred copy of the video.
@@ -27,7 +27,7 @@ Settings (tool panel › Settings):
 - which FFmpeg to use
 - where exports go
 - preview quality and preview sound
-- whether Screen recording's Edit opens here
+- whether Screen Recorder's Edit opens here
 - clear the thumbnail cache
 
 ## Circle menu

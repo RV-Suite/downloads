@@ -1,5 +1,12 @@
 # Changelog — Tasks (ledge.tasks)
 
+## 1.2.3 (2027-01-01)
+- Clearer description, a fuller one on its About tab, and search words so it is easier to find.
+- Its page now also says that it calls Windows directly.
+
+## 1.2.2 (2027-01-01)
+- The project picker button says Choose instead of OK.
+
 ## 1.2.1
 
 - Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).

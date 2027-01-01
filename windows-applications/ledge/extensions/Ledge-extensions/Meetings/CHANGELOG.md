@@ -1,5 +1,8 @@
 # Meetings changelog
 
+## 1.3.0 (2027-01-01)
+- New name: Meetings. Search also finds it by its old name and everyday words. Fuller description on its About tab.
+
 ## 1.2.1
 
 - Says where its updates come from (Ledge's public download page), so Ledge 3.3.0 can check for newer versions and update it (Settings › Updates).

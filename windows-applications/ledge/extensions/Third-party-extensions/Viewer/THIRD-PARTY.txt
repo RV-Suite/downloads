@@ -1,0 +1,18 @@
+Viewer (ledge.viewer) contains these open-source works. Their full licence texts are in the "licences" folder of the extension.
+
+Bleed 0.1.0-alpha.11   MIT, Copyright (c) 2026 Ryan Vogel   https://github.com/anomalyco/bleed
+    The whole program and web editor from the official Windows release. Changed: one line in web/app.html loads ledge/bridge.js,
+    and the web manifest has another name. Viewer is not made or endorsed by the makers of Bleed.
+    Inside Bleed: Blood web runtime (MIT), icons by Lucide (ISC), Tabler (MIT), Iconoir (MIT), Inter and JetBrains Mono (SIL OFL 1.1),
+    U2-Net cutout model (Apache-2.0), and BiRefNet (MIT) if you download the bigger model.
+PDF.js 4.10.38          Apache-2.0    https://github.com/mozilla/pdf.js
+marked 18.4.5           MIT           https://github.com/markedjs/marked
+DOMPurify 3.5.2         Apache-2.0 or MPL-2.0 (used under Apache-2.0)   https://github.com/cure53/DOMPurify
+docx-preview 0.4.1      Apache-2.0    https://github.com/VolodymyrBaydalka/docxjs
+JSZip 3.10.2            MIT or GPL-3.0 (used under MIT)   https://github.com/Stuk/jszip
+UTIF.js 4.1.0           MIT           https://github.com/photopea/UTIF.js
+pako                    MIT and Zlib  https://github.com/nodeca/pako
+highlight.js 11.13.0    BSD-3-Clause  https://github.com/highlightjs/highlight.js
+three.js 0.188.0        MIT           https://github.com/mrdoob/three.js
+Microsoft WebView2 SDK  BSD-style licence of Microsoft (WebView2-LICENSE.txt). The browser itself is part of Windows.
+SharpCompress (part of Ledge)  MIT    https://github.com/adamhathcock/sharpcompress

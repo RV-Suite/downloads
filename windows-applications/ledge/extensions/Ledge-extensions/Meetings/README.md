@@ -2,9 +2,9 @@
 
 # Meetings
 
-Upcoming meetings with Join buttons, and Teams call controls: mute, camera, hand, reactions, leave
+Upcoming meetings with Join buttons, and Teams call controls.
 
-### [⬇ Download Meetings 1.2.1](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Ledge-extensions/Meetings/Meetings-1.2.1.zip)
+### [⬇ Download Meetings 1.3.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Ledge-extensions/Meetings/Meetings-1.3.0.zip)
 
 19 KB · zip file. Extract it, then follow **HOW TO INSTALL.txt**.
 

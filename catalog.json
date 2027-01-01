@@ -9,191 +9,151 @@
       "order": 1,
       "channels": {
         "preview": {
-          "version": "3.3.0",
-          "file": "Ledge-3.3.0.zip",
-          "size": 54881028,
-          "sha256": "943a8bffd136d477a978b27c730bcf6bb64d9f9af59c66f658c1a316299c82de",
-          "date": "30 Dec 2026",
+          "version": "3.10.0",
+          "file": "Ledge-3.10.0.zip",
+          "size": 53491282,
+          "sha256": "35b6b7a0363934dea3f0e85865f6a9edef890164a28b43dfeb54543114b5ed2f",
+          "date": "1 Jan 2027",
           "extensions": [
             {
               "kind": "all",
               "name": "All Ledge extensions",
-              "version": "3.3.0",
-              "about": "All 35 extensions in one zip",
+              "version": "3.10.0",
+              "about": "All 30 extensions in one zip",
               "group": "",
               "folder": "",
-              "file": "All-Ledge-Extensions-3.3.0.zip",
-              "size": 4590415
+              "file": "All-Ledge-Extensions-3.10.0.zip",
+              "size": 27130952
             },
             {
               "kind": "app",
-              "name": "Browser companion",
-              "version": "1.5.1",
-              "about": "Works with the Ledge Companion extension for Chrome and Edge: your downloads in one place (pause, resume, cancel, retry, open, history) and your Password Wallet logins suggested under sign-in boxes.",
+              "name": "App Groups",
+              "version": "1.4.0",
+              "about": "App groups that open apps, files, links and tools in one click, and tab groups of up to 5 tools.",
               "group": "Ledge-extensions",
-              "folder": "Browser-companion",
-              "file": "Browser-companion-1.5.1.zip",
-              "size": 68101
+              "folder": "App-Groups",
+              "file": "App-Groups-1.4.0.zip",
+              "size": 66420
             },
             {
               "kind": "app",
-              "name": "Browser zoom",
-              "version": "1.1.1",
-              "about": "Zoom buttons while a browser is in front",
+              "name": "Browser Helper",
+              "version": "1.7.0",
+              "about": "Zoom buttons for any browser. With the Ledge add-on for Chrome or Edge: downloads in one place and saved passwords at sign-in.",
               "group": "Ledge-extensions",
-              "folder": "Browser-zoom",
-              "file": "Browser-zoom-1.1.1.zip",
-              "size": 5278
+              "folder": "Browser-Helper",
+              "file": "Browser-Helper-1.7.0.zip",
+              "size": 69993
             },
             {
               "kind": "app",
-              "name": "Clipboard history",
-              "version": "1.3.1",
-              "about": "Everything you copied: text, links, colours, pictures and files. Search, pin and paste back",
+              "name": "Calculator",
+              "version": "1.4.0",
+              "about": "Calculator, plain-English sums, units, money, ready-made calculators and your own formulas.",
               "group": "Ledge-extensions",
-              "folder": "Clipboard-history",
-              "file": "Clipboard-history-1.3.1.zip",
-              "size": 50298
+              "folder": "Calculator",
+              "file": "Calculator-1.4.0.zip",
+              "size": 160212
             },
             {
               "kind": "app",
-              "name": "Clock & calendar",
-              "version": "1.1.1",
-              "about": "Clock and calendar, with upcoming events",
+              "name": "Calendar",
+              "version": "1.2.0",
+              "about": "Clock and month calendar, with world clocks and upcoming events.",
               "group": "Ledge-extensions",
-              "folder": "Clock-and-calendar",
-              "file": "Clock-and-calendar-1.1.1.zip",
-              "size": 8440
+              "folder": "Calendar",
+              "file": "Calendar-1.2.0.zip",
+              "size": 8523
             },
             {
               "kind": "app",
-              "name": "Color picker",
-              "version": "1.2.1",
-              "about": "Pick any colour on screen and copy it in 8 formats, check contrast, keep palettes",
+              "name": "Clipboard",
+              "version": "1.6.0",
+              "about": "Everything you copy: text, links, colours, pictures and files. Search, pin and paste it back.",
               "group": "Ledge-extensions",
-              "folder": "Color-picker",
-              "file": "Color-picker-1.2.1.zip",
-              "size": 33380
+              "folder": "Clipboard",
+              "file": "Clipboard-1.6.0.zip",
+              "size": 65404
             },
             {
               "kind": "app",
-              "name": "Copy Deck",
-              "version": "1.4.1",
-              "about": "Collect several copies and paste them one after another",
+              "name": "Colour & Measure",
+              "version": "1.4.0",
+              "about": "Pick any colour on screen, check contrast and keep palettes; measure anything with an on-screen ruler.",
               "group": "Ledge-extensions",
-              "folder": "Copy-Deck",
-              "file": "Copy-Deck-1.4.1.zip",
-              "size": 63207
+              "folder": "Colour-and-Measure",
+              "file": "Colour-and-Measure-1.4.0.zip",
+              "size": 44537
             },
             {
               "kind": "app",
-              "name": "Counter",
-              "version": "1.2.1",
-              "about": "Count finished work items over a timed session and see your pace, like 14 in the last 5 minutes",
+              "name": "Command Runner",
+              "version": "1.2.0",
+              "about": "Run your saved commands and scripts from the bar, and make rules that run them for you.",
+              "group": "Ledge-extensions",
+              "folder": "Command-Runner",
+              "file": "Command-Runner-1.2.0.zip",
+              "size": 34071
+            },
+            {
+              "kind": "app",
+              "name": "Convert Ring",
+              "version": "1.3.0",
+              "about": "Hold Ctrl and drag a file anywhere: a ring opens at the mouse to convert, edit or send it on.",
               "group": "Third-party-extensions",
-              "folder": "Counter",
-              "file": "Counter-1.2.1.zip",
-              "size": 45306
+              "folder": "Convert-Ring",
+              "file": "Convert-Ring-1.3.0.zip",
+              "size": 1957279
             },
             {
               "kind": "app",
-              "name": "Currency converter",
-              "version": "1.2.1",
-              "about": "Live and offline currency rates, favourites and history",
-              "group": "Ledge-extensions",
-              "folder": "Currency-converter",
-              "file": "Currency-converter-1.2.1.zip",
-              "size": 17466
-            },
-            {
-              "kind": "app",
-              "name": "Developer tools",
-              "version": "1.1.1",
-              "about": "JSON, YAML, XML, Base64, URL/HTML encoding, hashes, GUIDs, Unix time",
-              "group": "Ledge-extensions",
-              "folder": "Developer-tools",
-              "file": "Developer-tools-1.1.1.zip",
-              "size": 7689
-            },
-            {
-              "kind": "app",
-              "name": "Display and sound",
-              "version": "1.0.1",
-              "about": "Brightness of every screen, volume, sound output and microphone in one panel, with setups you can bring back in one click",
+              "name": "Display & Sound",
+              "version": "1.1.0",
+              "about": "Brightness of every screen, volume, sound output and microphone in one panel, with saved setups.",
               "group": "Third-party-extensions",
-              "folder": "Display-and-sound",
-              "file": "Display-and-sound-1.0.1.zip",
-              "size": 34080
+              "folder": "Display-and-Sound",
+              "file": "Display-and-Sound-1.1.0.zip",
+              "size": 34132
             },
             {
               "kind": "app",
-              "name": "Drop Ring",
-              "version": "1.2.2",
-              "about": "Hold Ctrl and drag a file anywhere: a ring opens at the mouse to convert it, edit it or send it to another tool",
+              "name": "File Tools",
+              "version": "1.4.0",
+              "about": "Zip, PDF and text-file tools, rename many files at once, and see which app is using a file.",
+              "group": "Ledge-extensions",
+              "folder": "File-Tools",
+              "file": "File-Tools-1.4.0.zip",
+              "size": 30836
+            },
+            {
+              "kind": "app",
+              "name": "Focus Desks",
+              "version": "1.2.0",
+              "about": "Desks such as Design or Office: while you are at one, only its apps, sites and tools can be used.",
               "group": "Third-party-extensions",
-              "folder": "Drop-Ring",
-              "file": "Drop-Ring-1.2.2.zip",
-              "size": 1956160
+              "folder": "Focus-Desks",
+              "file": "Focus-Desks-1.2.0.zip",
+              "size": 59294
             },
             {
               "kind": "app",
-              "name": "File tools",
-              "version": "1.3.1",
-              "about": "Zip, PDF and text-file tools, rename many files, see which app uses a file",
+              "name": "Focus Timer",
+              "version": "1.3.0",
+              "about": "Focus rounds with short and long breaks, and strict focus that allows only your chosen apps and sites.",
               "group": "Ledge-extensions",
-              "folder": "File-tools",
-              "file": "File-tools-1.3.1.zip",
-              "size": 30672
+              "folder": "Focus-Timer",
+              "file": "Focus-Timer-1.3.0.zip",
+              "size": 32610
             },
             {
               "kind": "app",
-              "name": "Find in text",
-              "version": "1.0.1",
-              "about": "Find words in long text",
-              "group": "Ledge-extensions",
-              "folder": "Find-in-text",
-              "file": "Find-in-text-1.0.1.zip",
-              "size": 7037
-            },
-            {
-              "kind": "app",
-              "name": "Focus timer",
-              "version": "1.2.1",
-              "about": "Focus timer with short and long breaks, and strict focus: only your chosen apps and sites during focus rounds",
-              "group": "Ledge-extensions",
-              "folder": "Focus-timer",
-              "file": "Focus-timer-1.2.1.zip",
-              "size": 32525
-            },
-            {
-              "kind": "app",
-              "name": "Image tools",
-              "version": "1.5.0",
-              "about": "Resize, convert and crop pictures; make them bigger and clearer with AI; edit with layers, text, shapes and Magic Eraser",
+              "name": "Image Studio",
+              "version": "1.6.0",
+              "about": "Resize, convert and crop pictures, make them bigger and clearer with AI, and edit with layers.",
               "group": "Ledge-extensions",
               "folder": "Image-tools",
-              "file": "Image-tools-1.5.0.zip",
-              "size": 90918
-            },
-            {
-              "kind": "app",
-              "name": "Keep Awake",
-              "version": "1.2.1",
-              "about": "Keep the PC awake for a while, until a time, or while an app runs",
-              "group": "Ledge-extensions",
-              "folder": "Keep-Awake",
-              "file": "Keep-Awake-1.2.1.zip",
-              "size": 14071
-            },
-            {
-              "kind": "app",
-              "name": "Launcher",
-              "version": "1.2.1",
-              "about": "App Groups open apps, files, links and tools with one click, picked from a scan of your PC; Tab Groups put up to 5 tools in one tab",
-              "group": "Ledge-extensions",
-              "folder": "Launcher",
-              "file": "Launcher-1.2.1.zip",
-              "size": 64285
+              "file": "Image-Studio-1.6.0.zip",
+              "size": 100044
             },
             {
               "kind": "browser",
@@ -217,183 +177,173 @@
             },
             {
               "kind": "app",
-              "name": "Link tools",
-              "version": "1.4.1",
-              "about": "Open, shorten and save links, and make your own QR codes and small web pages",
+              "name": "Links & QR",
+              "version": "1.5.0",
+              "about": "Open, shorten and save links, make your own QR codes and small web pages.",
               "group": "Ledge-extensions",
-              "folder": "Link-tools",
-              "file": "Link-tools-1.4.1.zip",
-              "size": 1120869
+              "folder": "Links-and-QR",
+              "file": "Links-and-QR-1.5.0.zip",
+              "size": 1121033
+            },
+            {
+              "kind": "app",
+              "name": "Media Controls",
+              "version": "1.2.0",
+              "about": "What's playing in any app, with previous, play/pause and next.",
+              "group": "Ledge-extensions",
+              "folder": "Media-Controls",
+              "file": "Media-Controls-1.2.0.zip",
+              "size": 7522
             },
             {
               "kind": "app",
               "name": "Meetings",
-              "version": "1.2.1",
-              "about": "Upcoming meetings with Join buttons, and Teams call controls: mute, camera, hand, reactions, leave",
+              "version": "1.3.0",
+              "about": "Upcoming meetings with Join buttons, and Teams call controls.",
               "group": "Ledge-extensions",
               "folder": "Meetings",
-              "file": "Meetings-1.2.1.zip",
-              "size": 19071
+              "file": "Meetings-1.3.0.zip",
+              "size": 19118
             },
             {
               "kind": "app",
-              "name": "My commands",
-              "version": "1.1.1",
-              "about": "Run your saved commands and scripts",
+              "name": "Notes",
+              "version": "1.4.0",
+              "about": "Notes with pictures, folders, pins and search. Lock single notes or the whole tool.",
               "group": "Ledge-extensions",
-              "folder": "My-commands",
-              "file": "My-commands-1.1.1.zip",
-              "size": 33948
+              "folder": "Notes",
+              "file": "Notes-1.4.0.zip",
+              "size": 64542
             },
             {
               "kind": "app",
-              "name": "Now playing",
-              "version": "1.1.1",
-              "about": "What's playing, with previous, play/pause and next",
+              "name": "Passwords",
+              "version": "1.4.0",
+              "about": "Passwords kept on this PC, encrypted with your master password. Import, search, copy and fill in the browser.",
               "group": "Ledge-extensions",
-              "folder": "Now-playing",
-              "file": "Now-playing-1.1.1.zip",
-              "size": 7390
+              "folder": "Passwords",
+              "file": "Passwords-1.4.0.zip",
+              "size": 64089
             },
             {
               "kind": "app",
-              "name": "Number tools",
-              "version": "1.2.1",
-              "about": "Calculator, units, ready-made calculators and your own formulas",
+              "name": "Paste Queue",
+              "version": "1.6.0",
+              "about": "Collect several copies into a deck, then paste them one after another or all at once.",
               "group": "Ledge-extensions",
-              "folder": "Number-tools",
-              "file": "Number-tools-1.2.1.zip",
-              "size": 148370
+              "folder": "Paste-Queue",
+              "file": "Paste-Queue-1.6.0.zip",
+              "size": 66713
             },
             {
               "kind": "app",
-              "name": "Password Wallet",
-              "version": "1.3.1",
-              "about": "Passwords kept on this PC, encrypted with your master password (AES-256-GCM). Import from Chrome and Edge, search, copy, organise in folders. Locks itself when you're away; Windows Hello or your Windows password opens it between main passwords.",
+              "name": "Reminders & Alarms",
+              "version": "1.3.0",
+              "about": "Quick reminders with a countdown on the bar, and full alarms.",
               "group": "Ledge-extensions",
-              "folder": "Password-Wallet",
-              "file": "Password-Wallet-1.3.1.zip",
-              "size": 64022
+              "folder": "Reminders-and-Alarms",
+              "file": "Reminders-and-Alarms-1.3.0.zip",
+              "size": 31330
             },
             {
               "kind": "app",
-              "name": "Reminders",
-              "version": "1.2.1",
-              "about": "Quick reminders with a countdown on the bar, and full alarms",
+              "name": "Screen Recorder",
+              "version": "1.5.0",
+              "about": "Record an area, a window or a screen, with sound, pause and resume.",
               "group": "Ledge-extensions",
-              "folder": "Reminders",
-              "file": "Reminders-1.2.1.zip",
-              "size": 31104
-            },
-            {
-              "kind": "app",
-              "name": "Screen recording",
-              "version": "1.4.1",
-              "about": "Record an area, a window or a screen, with sound, pause and resume",
-              "group": "Ledge-extensions",
-              "folder": "Screen-recording",
-              "file": "Screen-recording-1.4.1.zip",
-              "size": 26463
-            },
-            {
-              "kind": "app",
-              "name": "Screen ruler",
-              "version": "1.1.1",
-              "about": "A ruler on the screen in px, mm, cm or inches, with markers and calibration",
-              "group": "Ledge-extensions",
-              "folder": "Screen-ruler",
-              "file": "Screen-ruler-1.1.1.zip",
-              "size": 16338
-            },
-            {
-              "kind": "app",
-              "name": "Screen text",
-              "version": "1.5.1",
-              "about": "Read text from the screen, or pick the text you want in pictures and on the live screen",
-              "group": "Ledge-extensions",
-              "folder": "Screen-text",
-              "file": "Screen-text-1.5.1.zip",
-              "size": 59409
+              "folder": "Screen-Recorder",
+              "file": "Screen-Recorder-1.5.0.zip",
+              "size": 26636
             },
             {
               "kind": "app",
               "name": "Screenshot",
-              "version": "1.3.1",
-              "about": "Area, window, screen, free-draw and multi-area screenshots, with a gallery",
+              "version": "1.3.3",
+              "about": "Area, window, screen, free-draw and several-area screenshots, long pages, and a gallery.",
               "group": "Ledge-extensions",
               "folder": "Screenshot",
-              "file": "Screenshot-1.3.1.zip",
-              "size": 12065
+              "file": "Screenshot-1.3.3.zip",
+              "size": 12237
             },
             {
               "kind": "app",
-              "name": "Secure Notes",
-              "version": "1.3.1",
-              "about": "Notes with pictures that open without a password. Lock single notes or the whole tool: Windows Hello or your Windows password opens them, with the Password Wallet's main password (or a Notes password) every few days. Folders, pins, search.",
+              "name": "Stay Awake",
+              "version": "1.3.0",
+              "about": "Keep the PC awake for a while, until a time, or while an app runs.",
               "group": "Ledge-extensions",
-              "folder": "Secure-Notes",
-              "file": "Secure-Notes-1.3.1.zip",
-              "size": 64557
+              "folder": "Stay-Awake",
+              "file": "Stay-Awake-1.3.0.zip",
+              "size": 14190
             },
             {
               "kind": "app",
-              "name": "Selected text",
-              "version": "1.2.1",
-              "about": "Actions for text you select in any app",
+              "name": "System Monitor",
+              "version": "1.2.0",
+              "about": "CPU, memory and GPU use, with one-minute graphs.",
               "group": "Ledge-extensions",
-              "folder": "Selected-text",
-              "file": "Selected-text-1.2.1.zip",
-              "size": 12218
-            },
-            {
-              "kind": "app",
-              "name": "System performance",
-              "version": "1.1.1",
-              "about": "CPU, memory and GPU use with one-minute graphs",
-              "group": "Ledge-extensions",
-              "folder": "System-performance",
-              "file": "System-performance-1.1.1.zip",
-              "size": 22054
+              "folder": "System-Monitor",
+              "file": "System-Monitor-1.2.0.zip",
+              "size": 22111
             },
             {
               "kind": "app",
               "name": "Tasks",
-              "version": "1.2.1",
-              "about": "Projects, sections, tasks and subtasks with your own statuses and categories, start and end times, alarms, rich notes, links between tasks, a board view and calendar sync.",
+              "version": "1.2.3",
+              "about": "Projects, sections, tasks and subtasks with statuses, alarms, rich notes, board and calendar views.",
               "group": "Third-party-extensions",
               "folder": "Tasks",
-              "file": "Tasks-1.2.1.zip",
-              "size": 185822
+              "file": "Tasks-1.2.3.zip",
+              "size": 185871
             },
             {
               "kind": "app",
-              "name": "Text tools",
-              "version": "1.2.1",
-              "about": "Change case, clean up lines, count words, optional AI writing",
+              "name": "Text Capture",
+              "version": "1.6.0",
+              "about": "Read text from the screen or from a picture, and pick just the words you want.",
               "group": "Ledge-extensions",
-              "folder": "Text-tools",
-              "file": "Text-tools-1.2.1.zip",
-              "size": 7960
+              "folder": "Text-Capture",
+              "file": "Text-Capture-1.6.0.zip",
+              "size": 59581
             },
             {
               "kind": "app",
-              "name": "Video editor",
-              "version": "1.5.0",
-              "about": "Cut, crop and join videos; add text, blur, logos and zoom as layers; capture frames; export MP4, WebM, GIF, sound or a ZIP of pictures",
+              "name": "Text Kit",
+              "version": "1.4.0",
+              "about": "Change case, clean up and count text, find words in long text, act on selected text, and developer tools.",
+              "group": "Ledge-extensions",
+              "folder": "Text-Kit",
+              "file": "Text-Kit-1.4.0.zip",
+              "size": 19980
+            },
+            {
+              "kind": "app",
+              "name": "Video Editor",
+              "version": "1.6.0",
+              "about": "Cut, crop and join videos, add text, blur, logos and zoom, and export MP4, WebM or GIF.",
               "group": "Third-party-extensions",
               "folder": "Video-editor",
-              "file": "Video-editor-1.5.0.zip",
-              "size": 185927
+              "file": "Video-Editor-1.6.0.zip",
+              "size": 185991
             },
             {
               "kind": "app",
-              "name": "Work desks",
-              "version": "1.0.1",
-              "about": "Make desks such as Design or Office. While you are at one, only its own apps, websites and Ledge tools can be used",
+              "name": "Viewer",
+              "version": "1.0.2",
+              "about": "Open and look at almost any file in one window.",
               "group": "Third-party-extensions",
-              "folder": "Work-desks",
-              "file": "Work-desks-1.0.1.zip",
-              "size": 58968
+              "folder": "Viewer",
+              "file": "Viewer-1.0.2.zip",
+              "size": 22533697
+            },
+            {
+              "kind": "app",
+              "name": "Work Counter",
+              "version": "1.3.0",
+              "about": "Count finished work items over a timed session and see your pace.",
+              "group": "Third-party-extensions",
+              "folder": "Work-Counter",
+              "file": "Work-Counter-1.3.0.zip",
+              "size": 45780
             }
           ]
         }

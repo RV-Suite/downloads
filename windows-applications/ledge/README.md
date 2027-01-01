@@ -9,9 +9,9 @@ A bar that sits on any edge of your Windows screen, or floats, and keeps everyda
 ## Download
 
 <!-- downloads:start -->
-### [⬇ Download Ledge 3.3.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-3.3.0.zip)
+### [⬇ Download Ledge 3.10.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/Ledge-3.10.0.zip)
 
-Latest version (preview, still being tested) · 30 Dec 2026 · 52.3 MB · zip file
+Latest version (preview, still being tested) · 1 Jan 2027 · 51.0 MB · zip file
 
 1. Download the zip and extract it: right-click it, then **Extract All**.
 2. Open **HOW TO INSTALL.txt** and follow the steps.
@@ -20,7 +20,7 @@ Latest version (preview, still being tested) · 30 Dec 2026 · 52.3 MB · zip fi
 
 SHA-256:
 
-- `Ledge-3.3.0.zip`: `943a8bffd136d477a978b27c730bcf6bb64d9f9af59c66f658c1a316299c82de`
+- `Ledge-3.10.0.zip`: `35b6b7a0363934dea3f0e85865f6a9edef890164a28b43dfeb54543114b5ed2f`
 
 </details>
 
@@ -28,23 +28,24 @@ SHA-256:
 
 **[See and download each extension](https://github.com/RV-Suite/downloads/tree/main/windows-applications/ledge/extensions)**. Every extension is a zip with its own **HOW TO INSTALL.txt**.
 
-**[⬇ All Ledge extensions](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/All-Ledge-Extensions-3.3.0.zip)** (4.4 MB) puts all of them in one zip.
+**[⬇ All Ledge extensions](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/All-Ledge-Extensions-3.10.0.zip)** (25.9 MB) puts all of them in one zip.
 <!-- downloads:end -->
 
-The zip has one installer with 29 extensions included. Counter, Display and sound, Drop Ring, Tasks, Video editor and Work desks are separate downloads, in the [third-party extensions folder](extensions/Third-party-extensions). To update later, open **Settings › Updates** in Ledge. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
+The zip has one installer, **Ledge Basic**, with 12 extensions: Clipboard, Paste Queue, App Groups, Calendar, Reminders & Alarms, Screenshot, Text Capture, Media Controls, Calculator, Stay Awake, Focus Timer and Colour & Measure. All other extensions are free separate downloads in the [extensions folder](extensions), and you can add them in Ledge under **Settings › Updates**. To update later, open **Settings › Updates** in Ledge. [How to install](INSTALL.md) · [What changed](CHANGELOG.md)
 
 ## What you get
 
 | Tool | What it does |
 |---|---|
-| Clipboard history and Copy Deck | Find, pin and paste recent copies; collect several and paste them in order |
-| Launcher | Open groups of apps, files, folders and links together |
-| Screenshot, screen text, recording | Capture an area or the full screen, copy text from it, record video |
-| Image editor | Resize, convert, crop, draw, blur, remove backgrounds and make pictures bigger with AI |
-| Password Wallet and Secure Notes | Encrypted passwords and notes, with a recovery key |
-| Reminders, alarms, focus timer, Keep Awake | Full-screen alerts, repeat rules, timed sessions |
-| Number tools and currency | Calculator, all common units and 150+ currencies |
+| Clipboard and Paste Queue | Find, pin and paste recent copies; collect several and paste them in order |
+| App Groups | Open groups of apps, files, folders and links together |
+| Screenshot, Text Capture, Screen Recorder | Capture an area or the full screen, copy text from it, record video |
+| Image Studio | Resize, convert, crop, draw, blur, remove backgrounds and make pictures bigger with AI |
+| Passwords and Notes | Encrypted passwords and notes, with a recovery key |
+| Reminders & Alarms, Focus Timer, Stay Awake | Full-screen alerts, repeat rules, timed sessions |
+| Calculator | Calculator, all common units and 150+ currencies |
 | Downloads | Pause, resume and open browser downloads (needs Ledge Companion, included) |
+| Viewer (extra extension) | Open almost any file, with a design editor inside |
 | Backup and sync | One encrypted file for everything, with optional Google Drive |
 
 ## Good to know

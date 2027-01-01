@@ -1,11 +1,11 @@
 # Meetings: how to use it
 
-1. Connect your calendar in Upcoming meetings.
+1. Connect your calendar in Upcoming Meetings.
 2. Join a meeting with its Join button.
 
 ## Teams call controls
 
-1. Join a Teams meeting.
+1. Join a Call Controls.
 2. Use the bar buttons or the "In a call" tab for mute, camera, raise hand, reactions and leave.
 
 Settings for this tool: Ledge › Settings › the tool's name in the Tools list.

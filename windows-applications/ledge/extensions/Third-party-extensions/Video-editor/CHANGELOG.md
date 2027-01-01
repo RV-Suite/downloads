@@ -1,5 +1,11 @@
 # Video editor changelog
 
+## 1.6.0 (2027-01-01)
+- New name: Video Editor. Search also finds it by its old name and everyday words. Fuller description on its About tab.
+
+## 1.5.1
+- FFmpeg's address follows the new folder on the public download page (extensions/Third-party-extensions/Video-editor). The old address still works.
+
 ## 1.5.0
 
 - FFmpeg now downloads from Ledge's own GitHub (RV-Suite/downloads › tools/ffmpeg) first, with its licence and source, and from BtbN when that copy isn't there. Same checksum check.

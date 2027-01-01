@@ -1,10 +1,10 @@
-[RV Suite](../../../../../README.md) › [Windows applications](../../../../README.md) › [Ledge](../../../README.md) › [Extensions](../../README.md) › [Third-party extensions](../README.md) › Video editor
+[RV Suite](../../../../../README.md) › [Windows applications](../../../../README.md) › [Ledge](../../../README.md) › [Extensions](../../README.md) › [Third-party extensions](../README.md) › Video Editor
 
-# Video editor
+# Video Editor
 
-Cut, crop and join videos; add text, blur, logos and zoom as layers; capture frames; export MP4, WebM, GIF, sound or a ZIP of pictures
+Cut, crop and join videos, add text, blur, logos and zoom, and export MP4, WebM or GIF.
 
-### [⬇ Download Video editor 1.5.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Third-party-extensions/Video-editor/Video-editor-1.5.0.zip)
+### [⬇ Download Video Editor 1.6.0](https://github.com/RV-Suite/downloads/raw/main/windows-applications/ledge/extensions/Third-party-extensions/Video-editor/Video-Editor-1.6.0.zip)
 
 182 KB · zip file. Extract it, then follow **HOW TO INSTALL.txt**.
 
@@ -12,7 +12,7 @@ Cut, crop and join videos; add text, blur, logos and zoom as layers; capture fra
 
 ## Files it needs
 
-Video editor uses these. Ledge offers to download what it needs, so you only need them to set it up by hand. Each folder explains what is inside.
+Video Editor uses these. Ledge offers to download what it needs, so you only need them to set it up by hand. Each folder explains what is inside.
 
 | File | Size |
 |---|---|

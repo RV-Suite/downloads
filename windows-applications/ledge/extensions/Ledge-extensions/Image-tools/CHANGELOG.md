@@ -1,5 +1,34 @@
 # Image tools changelog
 
+## 1.6.0 (2027-01-01)
+- New name: Image Studio. Search also finds it by its old name and everyday words. Fuller description on its About tab.
+
+## 1.5.5 (2027-01-01)
+- One spelling everywhere: colour.
+- Corners follow Ledge's corner style. Needs Ledge 3.9.0.
+
+## 1.5.4
+
+- **Run on**, at the top of the Enhance tab and in Settings: Automatic, Processor only, or one of your graphics cards by name.
+- Automatic now works on every PC: if the graphics card can't do a picture, the processor finishes it with the General model and the result says so. Ledge remembers it, so the next picture doesn't wait for the card first.
+- Processor only shows just what runs without a graphics card (General and Art).
+- The line above the button says about how long the picture will take.
+
+## 1.5.3
+
+- Fixed: models that use the graphics card could stop at the first part, because Windows resets a graphics card that is busy for too long. The work now goes to the card in smaller packs. If the card still stops, Enhance tries once more by itself in the smallest steps.
+- When something goes wrong, the message stays until you close it. It says what happened and what to do, with **Use General instead** (needs no graphics card), **Try again** and **Copy the details**.
+- Enhance no longer waits forever when the graphics card is gone.
+
+## 1.5.2
+
+- While a picture is enhanced, a ring on it shows the percentage and the time left, with Stop. Small pictures are done in one go, so there the percentage is an estimate from how long earlier pictures took.
+- **Drag out** on the before and after view: drag the enhanced picture into any app, onto another Ledge tool, or onto a canvas.
+- With canvas tabs (Ledge 3.5.0), the tab shows the percentage too, and you can work on another canvas meanwhile.
+
+## 1.5.1
+- The AI engine's address follows the new folder on the public download page (extensions/Ledge-extensions/Image-tools). The original RePixel release stays the backup.
+
 ## 1.5.0
 - Ledge 3.3.0 and newer can download the AI engine as a supporting file from Ledge's own download folder (Image-tools/files/engine), with the original RePixel release as a backup.
 - **Enhance**, a new tab in the image editor: makes pictures bigger (up to 16×, or an exact width or height) and clearer with AI, on this PC. Nothing is uploaded.
