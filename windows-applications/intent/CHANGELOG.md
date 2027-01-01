@@ -1,5 +1,15 @@
 # What changed in Intent
 
+## 0.8.1 — 1 Jan 2027, 9:50 AM IST
+New: **Updates** (in Settings), and a quieter new app alert.
+- **Intent tells you when a newer version is out.** It checks once a day; you can change that to each start, once a week, or only when you click. It never installs one by itself.
+- **Download and install** in one click: Intent checks the file, closes, and opens the installer. Your rules and settings stay.
+- **Scan a repository:** paste a public GitHub link to see whether it has a newer, the same or an older Intent.
+- What goes online: requests to GitHub for the version list, the notes and the download. Nothing about you or your rules is sent.
+- **New app alert, two switches** (both off at first): skip background programs such as updaters, and don't ask again after an app updates.
+- **The new app window** is wider, always fully on screen, and shows the whole location.
+- **Fix:** closing Intent now gives your VPN its normal routing back, as Pause does. Nothing is disconnected.
+
 ## 0.7.2 — 30 Dec 2026, 6:00 PM IST
 Everything from 0.5.0 to 0.7.1, plus fixes.
 - Works in small windows on every page, including Networks and Add apps.

@@ -11,9 +11,9 @@ Choose how each app connects on Windows. Send some programs, Chrome profiles, ta
 ## Download
 
 <!-- downloads:start -->
-### [⬇ Download Intent 0.7.2](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/Intent-0.7.2.zip)
+### [⬇ Download Intent 0.8.1](https://github.com/RV-Suite/downloads/raw/main/windows-applications/intent/Intent-0.8.1.zip)
 
-Latest version · 30 Dec 2026 · 56.0 MB · zip file
+Latest version · 1 Jan 2027 · 56.0 MB · zip file
 
 1. Download the zip and extract it: right-click it, then **Extract All**.
 2. Open **HOW TO INSTALL.txt** and follow the steps.
@@ -22,7 +22,7 @@ Latest version · 30 Dec 2026 · 56.0 MB · zip file
 
 SHA-256:
 
-- `Intent-0.7.2.zip`: `e84f3f4820ee6f8949248e4adb5ccf9eb6ce4e0beb28e70e7b89ea262a074fbf`
+- `Intent-0.8.1.zip`: `0c51a09e5cc195aca488542be8c8134f5e39227540336fd357fc978da2340d9f`
 
 </details>
 
@@ -43,6 +43,7 @@ SHA-256:
 | Browser | Route a Chrome profile, a tab group or a single site |
 | Websites | Set rules by domain |
 | Networks | Rules per Wi-Fi network, schedules, backup connections, and a question when a new app goes online |
+| Updates | In Settings: tells you when a newer Intent is out, and installs it when you say so |
 | Speed | Compare your normal connection, Wi-Fi, Ethernet and VPN side by side |
 | Activity | See routed and blocked connections |
 

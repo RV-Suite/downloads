@@ -25,7 +25,7 @@ Repeat for each Chrome profile you want to route.
 
 ## Update
 
-Install the new version over the old one. Your rules and settings are kept. Then reload the extension in `chrome://extensions`.
+From 0.8.1 on: **Settings › Updates › Download and install**. From an older version, install the new one over the old one. Your rules and settings are kept. Then reload the extension in `chrome://extensions`.
 
 ## Uninstall
 

@@ -408,11 +408,11 @@
       "order": 2,
       "channels": {
         "stable": {
-          "version": "0.7.2",
-          "file": "Intent-0.7.2.zip",
-          "size": 58669599,
-          "sha256": "e84f3f4820ee6f8949248e4adb5ccf9eb6ce4e0beb28e70e7b89ea262a074fbf",
-          "date": "30 Dec 2026",
+          "version": "0.8.1",
+          "file": "Intent-0.8.1.zip",
+          "size": 58689541,
+          "sha256": "0c51a09e5cc195aca488542be8c8134f5e39227540336fd357fc978da2340d9f",
+          "date": "1 Jan 2027",
           "extensions": [
             {
               "kind": "browser",
